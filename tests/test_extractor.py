@@ -24,3 +24,11 @@ def test_empty_text():
 
     assert result["PRODUCT"] == []
     assert result["VERSION"] == []
+
+
+def test_product_case_insensitive():
+    text = "После обновления google chrome возникла ошибка"
+
+    result = extract_mentions(text)
+
+    assert result["PRODUCT"] == ["Google Chrome"]
