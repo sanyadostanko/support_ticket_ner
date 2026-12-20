@@ -1,0 +1,37 @@
+[
+  {
+    "text": "После обновления Microsoft Office до версии 16.0.14332 возникла ошибка",
+    "entities": [
+      {"text": "Microsoft Office", "label": "PRODUCT"},
+      {"text": "16.0.14332", "label": "VERSION"}
+    ]
+  },
+  {
+    "text": "Google Chrome версии 120.0.6099.110 перестал открывать страницы",
+    "entities": [
+      {"text": "Google Chrome", "label": "PRODUCT"},
+      {"text": "120.0.6099.110", "label": "VERSION"}
+    ]
+  },
+  {
+    "text": "В Mozilla Firefox 115.0 обнаружена проблема с загрузкой сайтов",
+    "entities": [
+      {"text": "Mozilla Firefox", "label": "PRODUCT"},
+      {"text": "115.0", "label": "VERSION"}
+    ]
+  },
+  {
+    "text": "После установки Python 3.12.1 программа перестала запускаться",
+    "entities": [
+      {"text": "Python", "label": "PRODUCT"},
+      {"text": "3.12.1", "label": "VERSION"}
+    ]
+  },
+  {
+    "text": "Visual Studio Code 1.85.0 работает медленно",
+    "entities": [
+      {"text": "Visual Studio Code", "label": "PRODUCT"},
+      {"text": "1.85.0", "label": "VERSION"}
+    ]
+  }
+]
