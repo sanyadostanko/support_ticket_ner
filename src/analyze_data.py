@@ -3,7 +3,7 @@ from collections import Counter
 
 
 def analyze_dataset():
-    with open("data/tickets.json", "r", encoding="utf-8") as file:
+    with open("data/generated_tickets.json", "r", encoding="utf-8") as file:
         tickets = json.load(file)
 
     print("АНАЛИЗ НАБОРА ДАННЫХ")
