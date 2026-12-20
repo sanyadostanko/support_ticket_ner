@@ -33,5 +33,40 @@
       {"text": "Visual Studio Code", "label": "PRODUCT"},
       {"text": "1.85.0", "label": "VERSION"}
     ]
+  },
+  {
+    "text": "После обновления PostgreSQL 15.4 перестала работать база данных",
+    "entities": [
+      {"text": "PostgreSQL", "label": "PRODUCT"},
+      {"text": "15.4", "label": "VERSION"}
+    ]
+  },
+  {
+    "text": "В Google Chrome 121.0.6167.85 обнаружена ошибка при открытии сайтов",
+    "entities": [
+      {"text": "Google Chrome", "label": "PRODUCT"},
+      {"text": "121.0.6167.85", "label": "VERSION"}
+    ]
+  },
+  {
+    "text": "Python 3.11.8 некорректно обрабатывает некоторые файлы",
+    "entities": [
+      {"text": "Python", "label": "PRODUCT"},
+      {"text": "3.11.8", "label": "VERSION"}
+    ]
+  },
+  {
+    "text": "Пользователь сообщает об ошибке в Microsoft Office версии 16.0.17425.20176",
+    "entities": [
+      {"text": "Microsoft Office", "label": "PRODUCT"},
+      {"text": "16.0.17425.20176", "label": "VERSION"}
+    ]
+  },
+  {
+    "text": "После установки Mozilla Firefox 122.0 перестали загружаться страницы",
+    "entities": [
+      {"text": "Mozilla Firefox", "label": "PRODUCT"},
+      {"text": "122.0", "label": "VERSION"}
+    ]
   }
 ]
