@@ -1,0 +1,5102 @@
+[
+    {
+        "text": "После перехода на 7-Zip 3.12.1 появилась проблема с загрузкой.",
+        "entities": [
+            {
+                "text": "7-Zip",
+                "label": "PRODUCT",
+                "start": 18,
+                "end": 23
+            },
+            {
+                "text": "3.12.1",
+                "label": "VERSION",
+                "start": 24,
+                "end": 30
+            }
+        ]
+    },
+    {
+        "text": "Пользователь не может открыть файлы через Opera 3.12.1.",
+        "entities": [
+            {
+                "text": "Opera",
+                "label": "PRODUCT",
+                "start": 42,
+                "end": 47
+            },
+            {
+                "text": "3.12.1",
+                "label": "VERSION",
+                "start": 48,
+                "end": 54
+            }
+        ]
+    },
+    {
+        "text": "При использовании Python версии 15.4 возникла техническая проблема.",
+        "entities": [
+            {
+                "text": "Python",
+                "label": "PRODUCT",
+                "start": 18,
+                "end": 24
+            },
+            {
+                "text": "15.4",
+                "label": "VERSION",
+                "start": 32,
+                "end": 36
+            }
+        ]
+    },
+    {
+        "text": "Пользователь жалуется на нестабильную работу Windows 120.0.6099.110.",
+        "entities": [
+            {
+                "text": "Windows",
+                "label": "PRODUCT",
+                "start": 45,
+                "end": 52
+            },
+            {
+                "text": "120.0.6099.110",
+                "label": "VERSION",
+                "start": 53,
+                "end": 67
+            }
+        ]
+    },
+    {
+        "text": "После обновления Python до версии 3.12.1 возникла ошибка.",
+        "entities": [
+            {
+                "text": "Python",
+                "label": "PRODUCT",
+                "start": 17,
+                "end": 23
+            },
+            {
+                "text": "3.12.1",
+                "label": "VERSION",
+                "start": 34,
+                "end": 40
+            }
+        ]
+    },
+    {
+        "text": "Необходимо устранить неполадку в Microsoft Word 16.0.17425.20176.",
+        "entities": [
+            {
+                "text": "Microsoft Word",
+                "label": "PRODUCT",
+                "start": 33,
+                "end": 47
+            },
+            {
+                "text": "16.0.17425.20176",
+                "label": "VERSION",
+                "start": 48,
+                "end": 64
+            }
+        ]
+    },
+    {
+        "text": "Пользователь не может открыть файлы через Mozilla Firefox 115.0.",
+        "entities": [
+            {
+                "text": "Mozilla Firefox",
+                "label": "PRODUCT",
+                "start": 42,
+                "end": 57
+            },
+            {
+                "text": "115.0",
+                "label": "VERSION",
+                "start": 58,
+                "end": 63
+            }
+        ]
+    },
+    {
+        "text": "При запуске Google Chrome 15.4 появляется сообщение об ошибке.",
+        "entities": [
+            {
+                "text": "Google Chrome",
+                "label": "PRODUCT",
+                "start": 12,
+                "end": 25
+            },
+            {
+                "text": "15.4",
+                "label": "VERSION",
+                "start": 26,
+                "end": 30
+            }
+        ]
+    },
+    {
+        "text": "В Visual Studio Code 10.0 наблюдается неожиданное завершение работы.",
+        "entities": [
+            {
+                "text": "Visual Studio Code",
+                "label": "PRODUCT",
+                "start": 2,
+                "end": 20
+            },
+            {
+                "text": "10.0",
+                "label": "VERSION",
+                "start": 21,
+                "end": 25
+            }
+        ]
+    },
+    {
+        "text": "После установки Mozilla Firefox 2.4.0 программа перестала запускаться.",
+        "entities": [
+            {
+                "text": "Mozilla Firefox",
+                "label": "PRODUCT",
+                "start": 16,
+                "end": 31
+            },
+            {
+                "text": "2.4.0",
+                "label": "VERSION",
+                "start": 32,
+                "end": 37
+            }
+        ]
+    },
+    {
+        "text": "Не удаётся корректно использовать Adobe Photoshop версии 11.0.",
+        "entities": [
+            {
+                "text": "Adobe Photoshop",
+                "label": "PRODUCT",
+                "start": 34,
+                "end": 49
+            },
+            {
+                "text": "11.0",
+                "label": "VERSION",
+                "start": 57,
+                "end": 61
+            }
+        ]
+    },
+    {
+        "text": "Программа Python версии 16.0.14332 зависает при запуске.",
+        "entities": [
+            {
+                "text": "Python",
+                "label": "PRODUCT",
+                "start": 10,
+                "end": 16
+            },
+            {
+                "text": "16.0.14332",
+                "label": "VERSION",
+                "start": 24,
+                "end": 34
+            }
+        ]
+    },
+    {
+        "text": "Пользователь не может открыть файлы через Opera 122.0.",
+        "entities": [
+            {
+                "text": "Opera",
+                "label": "PRODUCT",
+                "start": 42,
+                "end": 47
+            },
+            {
+                "text": "122.0",
+                "label": "VERSION",
+                "start": 48,
+                "end": 53
+            }
+        ]
+    },
+    {
+        "text": "Не удаётся корректно использовать Mozilla Firefox версии 16.0.17425.20176.",
+        "entities": [
+            {
+                "text": "Mozilla Firefox",
+                "label": "PRODUCT",
+                "start": 34,
+                "end": 49
+            },
+            {
+                "text": "16.0.17425.20176",
+                "label": "VERSION",
+                "start": 57,
+                "end": 73
+            }
+        ]
+    },
+    {
+        "text": "При обновлении Microsoft Word до версии 2.4.0 произошла ошибка.",
+        "entities": [
+            {
+                "text": "Microsoft Word",
+                "label": "PRODUCT",
+                "start": 15,
+                "end": 29
+            },
+            {
+                "text": "2.4.0",
+                "label": "VERSION",
+                "start": 40,
+                "end": 45
+            }
+        ]
+    },
+    {
+        "text": "При работе с 7-Zip 3.12.1 регулярно возникают ошибки.",
+        "entities": [
+            {
+                "text": "7-Zip",
+                "label": "PRODUCT",
+                "start": 13,
+                "end": 18
+            },
+            {
+                "text": "3.12.1",
+                "label": "VERSION",
+                "start": 19,
+                "end": 25
+            }
+        ]
+    },
+    {
+        "text": "Требуется проверить ошибку в Microsoft Excel версии 15.4.",
+        "entities": [
+            {
+                "text": "Microsoft Excel",
+                "label": "PRODUCT",
+                "start": 29,
+                "end": 44
+            },
+            {
+                "text": "15.4",
+                "label": "VERSION",
+                "start": 52,
+                "end": 56
+            }
+        ]
+    },
+    {
+        "text": "Пользователь сообщает о сбое в Python версии 2.4.0.",
+        "entities": [
+            {
+                "text": "Python",
+                "label": "PRODUCT",
+                "start": 31,
+                "end": 37
+            },
+            {
+                "text": "2.4.0",
+                "label": "VERSION",
+                "start": 45,
+                "end": 50
+            }
+        ]
+    },
+    {
+        "text": "В версии 15.4 программы Adobe Photoshop обнаружен сбой.",
+        "entities": [
+            {
+                "text": "Adobe Photoshop",
+                "label": "PRODUCT",
+                "start": 24,
+                "end": 39
+            },
+            {
+                "text": "15.4",
+                "label": "VERSION",
+                "start": 9,
+                "end": 13
+            }
+        ]
+    },
+    {
+        "text": "Пользователь жалуется на нестабильную работу Visual Studio Code 10.0.",
+        "entities": [
+            {
+                "text": "Visual Studio Code",
+                "label": "PRODUCT",
+                "start": 45,
+                "end": 63
+            },
+            {
+                "text": "10.0",
+                "label": "VERSION",
+                "start": 64,
+                "end": 68
+            }
+        ]
+    },
+    {
+        "text": "После установки версии 2.4.0 программа Windows работает медленно.",
+        "entities": [
+            {
+                "text": "Windows",
+                "label": "PRODUCT",
+                "start": 39,
+                "end": 46
+            },
+            {
+                "text": "2.4.0",
+                "label": "VERSION",
+                "start": 23,
+                "end": 28
+            }
+        ]
+    },
+    {
+        "text": "При запуске Adobe Photoshop 115.0 появляется сообщение об ошибке.",
+        "entities": [
+            {
+                "text": "Adobe Photoshop",
+                "label": "PRODUCT",
+                "start": 12,
+                "end": 27
+            },
+            {
+                "text": "115.0",
+                "label": "VERSION",
+                "start": 28,
+                "end": 33
+            }
+        ]
+    },
+    {
+        "text": "При использовании Google Chrome версии 120.0.6099.110 возникла техническая проблема.",
+        "entities": [
+            {
+                "text": "Google Chrome",
+                "label": "PRODUCT",
+                "start": 18,
+                "end": 31
+            },
+            {
+                "text": "120.0.6099.110",
+                "label": "VERSION",
+                "start": 39,
+                "end": 53
+            }
+        ]
+    },
+    {
+        "text": "В процессе работы Python версии 122.0 произошёл сбой.",
+        "entities": [
+            {
+                "text": "Python",
+                "label": "PRODUCT",
+                "start": 18,
+                "end": 24
+            },
+            {
+                "text": "122.0",
+                "label": "VERSION",
+                "start": 32,
+                "end": 37
+            }
+        ]
+    },
+    {
+        "text": "Пользователь обнаружил ошибку после обновления Opera до 15.4.",
+        "entities": [
+            {
+                "text": "Opera",
+                "label": "PRODUCT",
+                "start": 47,
+                "end": 52
+            },
+            {
+                "text": "15.4",
+                "label": "VERSION",
+                "start": 56,
+                "end": 60
+            }
+        ]
+    },
+    {
+        "text": "После запуска Windows 2.4.0 пользователь столкнулся с неисправностью.",
+        "entities": [
+            {
+                "text": "Windows",
+                "label": "PRODUCT",
+                "start": 14,
+                "end": 21
+            },
+            {
+                "text": "2.4.0",
+                "label": "VERSION",
+                "start": 22,
+                "end": 27
+            }
+        ]
+    },
+    {
+        "text": "Необходимо устранить неполадку в 7-Zip 11.0.",
+        "entities": [
+            {
+                "text": "7-Zip",
+                "label": "PRODUCT",
+                "start": 33,
+                "end": 38
+            },
+            {
+                "text": "11.0",
+                "label": "VERSION",
+                "start": 39,
+                "end": 43
+            }
+        ]
+    },
+    {
+        "text": "Требуется проверить ошибку в Adobe Photoshop версии 2.4.0.",
+        "entities": [
+            {
+                "text": "Adobe Photoshop",
+                "label": "PRODUCT",
+                "start": 29,
+                "end": 44
+            },
+            {
+                "text": "2.4.0",
+                "label": "VERSION",
+                "start": 52,
+                "end": 57
+            }
+        ]
+    },
+    {
+        "text": "При обновлении 7-Zip до версии 3.12.1 произошла ошибка.",
+        "entities": [
+            {
+                "text": "7-Zip",
+                "label": "PRODUCT",
+                "start": 15,
+                "end": 20
+            },
+            {
+                "text": "3.12.1",
+                "label": "VERSION",
+                "start": 31,
+                "end": 37
+            }
+        ]
+    },
+    {
+        "text": "После перехода на Opera 16.0.14332 появилась проблема с загрузкой.",
+        "entities": [
+            {
+                "text": "Opera",
+                "label": "PRODUCT",
+                "start": 18,
+                "end": 23
+            },
+            {
+                "text": "16.0.14332",
+                "label": "VERSION",
+                "start": 24,
+                "end": 34
+            }
+        ]
+    },
+    {
+        "text": "Программа Mozilla Firefox версии 11.0 зависает при запуске.",
+        "entities": [
+            {
+                "text": "Mozilla Firefox",
+                "label": "PRODUCT",
+                "start": 10,
+                "end": 25
+            },
+            {
+                "text": "11.0",
+                "label": "VERSION",
+                "start": 33,
+                "end": 37
+            }
+        ]
+    },
+    {
+        "text": "После обновления Microsoft Office до версии 122.0 возникла ошибка.",
+        "entities": [
+            {
+                "text": "Microsoft Office",
+                "label": "PRODUCT",
+                "start": 17,
+                "end": 33
+            },
+            {
+                "text": "122.0",
+                "label": "VERSION",
+                "start": 44,
+                "end": 49
+            }
+        ]
+    },
+    {
+        "text": "В Adobe Photoshop 15.4 наблюдается неожиданное завершение работы.",
+        "entities": [
+            {
+                "text": "Adobe Photoshop",
+                "label": "PRODUCT",
+                "start": 2,
+                "end": 17
+            },
+            {
+                "text": "15.4",
+                "label": "VERSION",
+                "start": 18,
+                "end": 22
+            }
+        ]
+    },
+    {
+        "text": "После запуска Google Chrome 10.0 пользователь столкнулся с неисправностью.",
+        "entities": [
+            {
+                "text": "Google Chrome",
+                "label": "PRODUCT",
+                "start": 14,
+                "end": 27
+            },
+            {
+                "text": "10.0",
+                "label": "VERSION",
+                "start": 28,
+                "end": 32
+            }
+        ]
+    },
+    {
+        "text": "В PostgreSQL версии 16.0.14332 не работает основная функция.",
+        "entities": [
+            {
+                "text": "PostgreSQL",
+                "label": "PRODUCT",
+                "start": 2,
+                "end": 12
+            },
+            {
+                "text": "16.0.14332",
+                "label": "VERSION",
+                "start": 20,
+                "end": 30
+            }
+        ]
+    },
+    {
+        "text": "При использовании Python версии 16.0.17425.20176 возникла техническая проблема.",
+        "entities": [
+            {
+                "text": "Python",
+                "label": "PRODUCT",
+                "start": 18,
+                "end": 24
+            },
+            {
+                "text": "16.0.17425.20176",
+                "label": "VERSION",
+                "start": 32,
+                "end": 48
+            }
+        ]
+    },
+    {
+        "text": "После установки PostgreSQL 122.0 программа перестала запускаться.",
+        "entities": [
+            {
+                "text": "PostgreSQL",
+                "label": "PRODUCT",
+                "start": 16,
+                "end": 26
+            },
+            {
+                "text": "122.0",
+                "label": "VERSION",
+                "start": 27,
+                "end": 32
+            }
+        ]
+    },
+    {
+        "text": "Пользователь жалуется на нестабильную работу Python 16.0.17425.20176.",
+        "entities": [
+            {
+                "text": "Python",
+                "label": "PRODUCT",
+                "start": 45,
+                "end": 51
+            },
+            {
+                "text": "16.0.17425.20176",
+                "label": "VERSION",
+                "start": 52,
+                "end": 68
+            }
+        ]
+    },
+    {
+        "text": "Не удаётся корректно использовать Google Chrome версии 11.0.",
+        "entities": [
+            {
+                "text": "Google Chrome",
+                "label": "PRODUCT",
+                "start": 34,
+                "end": 47
+            },
+            {
+                "text": "11.0",
+                "label": "VERSION",
+                "start": 55,
+                "end": 59
+            }
+        ]
+    },
+    {
+        "text": "При запуске Opera 2.4.0 появляется сообщение об ошибке.",
+        "entities": [
+            {
+                "text": "Opera",
+                "label": "PRODUCT",
+                "start": 12,
+                "end": 17
+            },
+            {
+                "text": "2.4.0",
+                "label": "VERSION",
+                "start": 18,
+                "end": 23
+            }
+        ]
+    },
+    {
+        "text": "В версии 122.0 программы Google Chrome обнаружен сбой.",
+        "entities": [
+            {
+                "text": "Google Chrome",
+                "label": "PRODUCT",
+                "start": 25,
+                "end": 38
+            },
+            {
+                "text": "122.0",
+                "label": "VERSION",
+                "start": 9,
+                "end": 14
+            }
+        ]
+    },
+    {
+        "text": "При обновлении PostgreSQL до версии 15.4 произошла ошибка.",
+        "entities": [
+            {
+                "text": "PostgreSQL",
+                "label": "PRODUCT",
+                "start": 15,
+                "end": 25
+            },
+            {
+                "text": "15.4",
+                "label": "VERSION",
+                "start": 36,
+                "end": 40
+            }
+        ]
+    },
+    {
+        "text": "Требуется проверить ошибку в Python версии 11.0.",
+        "entities": [
+            {
+                "text": "Python",
+                "label": "PRODUCT",
+                "start": 29,
+                "end": 35
+            },
+            {
+                "text": "11.0",
+                "label": "VERSION",
+                "start": 43,
+                "end": 47
+            }
+        ]
+    },
+    {
+        "text": "В процессе работы Python версии 11.0 произошёл сбой.",
+        "entities": [
+            {
+                "text": "Python",
+                "label": "PRODUCT",
+                "start": 18,
+                "end": 24
+            },
+            {
+                "text": "11.0",
+                "label": "VERSION",
+                "start": 32,
+                "end": 36
+            }
+        ]
+    },
+    {
+        "text": "В версии 3.12.1 программы Windows обнаружен сбой.",
+        "entities": [
+            {
+                "text": "Windows",
+                "label": "PRODUCT",
+                "start": 26,
+                "end": 33
+            },
+            {
+                "text": "3.12.1",
+                "label": "VERSION",
+                "start": 9,
+                "end": 15
+            }
+        ]
+    },
+    {
+        "text": "Пользователь обнаружил ошибку после обновления Windows до 1.90.2.",
+        "entities": [
+            {
+                "text": "Windows",
+                "label": "PRODUCT",
+                "start": 47,
+                "end": 54
+            },
+            {
+                "text": "1.90.2",
+                "label": "VERSION",
+                "start": 58,
+                "end": 64
+            }
+        ]
+    },
+    {
+        "text": "При запуске Microsoft Office 15.4 появляется сообщение об ошибке.",
+        "entities": [
+            {
+                "text": "Microsoft Office",
+                "label": "PRODUCT",
+                "start": 12,
+                "end": 28
+            },
+            {
+                "text": "15.4",
+                "label": "VERSION",
+                "start": 29,
+                "end": 33
+            }
+        ]
+    },
+    {
+        "text": "После установки версии 115.0 программа Windows работает медленно.",
+        "entities": [
+            {
+                "text": "Windows",
+                "label": "PRODUCT",
+                "start": 39,
+                "end": 46
+            },
+            {
+                "text": "115.0",
+                "label": "VERSION",
+                "start": 23,
+                "end": 28
+            }
+        ]
+    },
+    {
+        "text": "При работе с Adobe Photoshop 3.12.1 регулярно возникают ошибки.",
+        "entities": [
+            {
+                "text": "Adobe Photoshop",
+                "label": "PRODUCT",
+                "start": 13,
+                "end": 28
+            },
+            {
+                "text": "3.12.1",
+                "label": "VERSION",
+                "start": 29,
+                "end": 35
+            }
+        ]
+    },
+    {
+        "text": "Пользователь не может открыть файлы через Visual Studio Code 115.0.",
+        "entities": [
+            {
+                "text": "Visual Studio Code",
+                "label": "PRODUCT",
+                "start": 42,
+                "end": 60
+            },
+            {
+                "text": "115.0",
+                "label": "VERSION",
+                "start": 61,
+                "end": 66
+            }
+        ]
+    },
+    {
+        "text": "Пользователь жалуется на нестабильную работу Microsoft Excel 16.0.17425.20176.",
+        "entities": [
+            {
+                "text": "Microsoft Excel",
+                "label": "PRODUCT",
+                "start": 45,
+                "end": 60
+            },
+            {
+                "text": "16.0.17425.20176",
+                "label": "VERSION",
+                "start": 61,
+                "end": 77
+            }
+        ]
+    },
+    {
+        "text": "При работе с Python 115.0 регулярно возникают ошибки.",
+        "entities": [
+            {
+                "text": "Python",
+                "label": "PRODUCT",
+                "start": 13,
+                "end": 19
+            },
+            {
+                "text": "115.0",
+                "label": "VERSION",
+                "start": 20,
+                "end": 25
+            }
+        ]
+    },
+    {
+        "text": "При работе с Python 15.4 регулярно возникают ошибки.",
+        "entities": [
+            {
+                "text": "Python",
+                "label": "PRODUCT",
+                "start": 13,
+                "end": 19
+            },
+            {
+                "text": "15.4",
+                "label": "VERSION",
+                "start": 20,
+                "end": 24
+            }
+        ]
+    },
+    {
+        "text": "При использовании Windows версии 1.85.0 возникла техническая проблема.",
+        "entities": [
+            {
+                "text": "Windows",
+                "label": "PRODUCT",
+                "start": 18,
+                "end": 25
+            },
+            {
+                "text": "1.85.0",
+                "label": "VERSION",
+                "start": 33,
+                "end": 39
+            }
+        ]
+    },
+    {
+        "text": "После запуска PostgreSQL 122.0 пользователь столкнулся с неисправностью.",
+        "entities": [
+            {
+                "text": "PostgreSQL",
+                "label": "PRODUCT",
+                "start": 14,
+                "end": 24
+            },
+            {
+                "text": "122.0",
+                "label": "VERSION",
+                "start": 25,
+                "end": 30
+            }
+        ]
+    },
+    {
+        "text": "Программа Google Chrome версии 3.12.1 зависает при запуске.",
+        "entities": [
+            {
+                "text": "Google Chrome",
+                "label": "PRODUCT",
+                "start": 10,
+                "end": 23
+            },
+            {
+                "text": "3.12.1",
+                "label": "VERSION",
+                "start": 31,
+                "end": 37
+            }
+        ]
+    },
+    {
+        "text": "При использовании Opera версии 10.0 возникла техническая проблема.",
+        "entities": [
+            {
+                "text": "Opera",
+                "label": "PRODUCT",
+                "start": 18,
+                "end": 23
+            },
+            {
+                "text": "10.0",
+                "label": "VERSION",
+                "start": 31,
+                "end": 35
+            }
+        ]
+    },
+    {
+        "text": "Не удаётся корректно использовать Mozilla Firefox версии 15.4.",
+        "entities": [
+            {
+                "text": "Mozilla Firefox",
+                "label": "PRODUCT",
+                "start": 34,
+                "end": 49
+            },
+            {
+                "text": "15.4",
+                "label": "VERSION",
+                "start": 57,
+                "end": 61
+            }
+        ]
+    },
+    {
+        "text": "После обновления Microsoft Word до версии 2.4.0 возникла ошибка.",
+        "entities": [
+            {
+                "text": "Microsoft Word",
+                "label": "PRODUCT",
+                "start": 17,
+                "end": 31
+            },
+            {
+                "text": "2.4.0",
+                "label": "VERSION",
+                "start": 42,
+                "end": 47
+            }
+        ]
+    },
+    {
+        "text": "После установки Google Chrome 16.0.17425.20176 программа перестала запускаться.",
+        "entities": [
+            {
+                "text": "Google Chrome",
+                "label": "PRODUCT",
+                "start": 16,
+                "end": 29
+            },
+            {
+                "text": "16.0.17425.20176",
+                "label": "VERSION",
+                "start": 30,
+                "end": 46
+            }
+        ]
+    },
+    {
+        "text": "В Google Chrome 115.0 наблюдается неожиданное завершение работы.",
+        "entities": [
+            {
+                "text": "Google Chrome",
+                "label": "PRODUCT",
+                "start": 2,
+                "end": 15
+            },
+            {
+                "text": "115.0",
+                "label": "VERSION",
+                "start": 16,
+                "end": 21
+            }
+        ]
+    },
+    {
+        "text": "В работе 7-Zip версии 2.4.0 обнаружена неисправность.",
+        "entities": [
+            {
+                "text": "7-Zip",
+                "label": "PRODUCT",
+                "start": 9,
+                "end": 14
+            },
+            {
+                "text": "2.4.0",
+                "label": "VERSION",
+                "start": 22,
+                "end": 27
+            }
+        ]
+    },
+    {
+        "text": "Пользователь не может открыть файлы через Adobe Photoshop 1.90.2.",
+        "entities": [
+            {
+                "text": "Adobe Photoshop",
+                "label": "PRODUCT",
+                "start": 42,
+                "end": 57
+            },
+            {
+                "text": "1.90.2",
+                "label": "VERSION",
+                "start": 58,
+                "end": 64
+            }
+        ]
+    },
+    {
+        "text": "Требуется проверить ошибку в Adobe Photoshop версии 1.90.2.",
+        "entities": [
+            {
+                "text": "Adobe Photoshop",
+                "label": "PRODUCT",
+                "start": 29,
+                "end": 44
+            },
+            {
+                "text": "1.90.2",
+                "label": "VERSION",
+                "start": 52,
+                "end": 58
+            }
+        ]
+    },
+    {
+        "text": "Необходимо устранить неполадку в Microsoft Office 115.0.",
+        "entities": [
+            {
+                "text": "Microsoft Office",
+                "label": "PRODUCT",
+                "start": 33,
+                "end": 49
+            },
+            {
+                "text": "115.0",
+                "label": "VERSION",
+                "start": 50,
+                "end": 55
+            }
+        ]
+    },
+    {
+        "text": "При обновлении Microsoft Word до версии 11.0 произошла ошибка.",
+        "entities": [
+            {
+                "text": "Microsoft Word",
+                "label": "PRODUCT",
+                "start": 15,
+                "end": 29
+            },
+            {
+                "text": "11.0",
+                "label": "VERSION",
+                "start": 40,
+                "end": 44
+            }
+        ]
+    },
+    {
+        "text": "Программа Python версии 2.4.0 зависает при запуске.",
+        "entities": [
+            {
+                "text": "Python",
+                "label": "PRODUCT",
+                "start": 10,
+                "end": 16
+            },
+            {
+                "text": "2.4.0",
+                "label": "VERSION",
+                "start": 24,
+                "end": 29
+            }
+        ]
+    },
+    {
+        "text": "Пользователь жалуется на нестабильную работу PostgreSQL 15.4.",
+        "entities": [
+            {
+                "text": "PostgreSQL",
+                "label": "PRODUCT",
+                "start": 45,
+                "end": 55
+            },
+            {
+                "text": "15.4",
+                "label": "VERSION",
+                "start": 56,
+                "end": 60
+            }
+        ]
+    },
+    {
+        "text": "Пользователь жалуется на нестабильную работу Microsoft Office 10.0.",
+        "entities": [
+            {
+                "text": "Microsoft Office",
+                "label": "PRODUCT",
+                "start": 45,
+                "end": 61
+            },
+            {
+                "text": "10.0",
+                "label": "VERSION",
+                "start": 62,
+                "end": 66
+            }
+        ]
+    },
+    {
+        "text": "Пользователь не может открыть файлы через Python 16.0.14332.",
+        "entities": [
+            {
+                "text": "Python",
+                "label": "PRODUCT",
+                "start": 42,
+                "end": 48
+            },
+            {
+                "text": "16.0.14332",
+                "label": "VERSION",
+                "start": 49,
+                "end": 59
+            }
+        ]
+    },
+    {
+        "text": "В процессе работы Google Chrome версии 122.0 произошёл сбой.",
+        "entities": [
+            {
+                "text": "Google Chrome",
+                "label": "PRODUCT",
+                "start": 18,
+                "end": 31
+            },
+            {
+                "text": "122.0",
+                "label": "VERSION",
+                "start": 39,
+                "end": 44
+            }
+        ]
+    },
+    {
+        "text": "После перехода на PostgreSQL 2.4.0 появилась проблема с загрузкой.",
+        "entities": [
+            {
+                "text": "PostgreSQL",
+                "label": "PRODUCT",
+                "start": 18,
+                "end": 28
+            },
+            {
+                "text": "2.4.0",
+                "label": "VERSION",
+                "start": 29,
+                "end": 34
+            }
+        ]
+    },
+    {
+        "text": "При использовании 7-Zip версии 1.85.0 возникла техническая проблема.",
+        "entities": [
+            {
+                "text": "7-Zip",
+                "label": "PRODUCT",
+                "start": 18,
+                "end": 23
+            },
+            {
+                "text": "1.85.0",
+                "label": "VERSION",
+                "start": 31,
+                "end": 37
+            }
+        ]
+    },
+    {
+        "text": "После установки 7-Zip 1.85.0 программа перестала запускаться.",
+        "entities": [
+            {
+                "text": "7-Zip",
+                "label": "PRODUCT",
+                "start": 16,
+                "end": 21
+            },
+            {
+                "text": "1.85.0",
+                "label": "VERSION",
+                "start": 22,
+                "end": 28
+            }
+        ]
+    },
+    {
+        "text": "После обновления Windows до версии 3.12.1 возникла ошибка.",
+        "entities": [
+            {
+                "text": "Windows",
+                "label": "PRODUCT",
+                "start": 17,
+                "end": 24
+            },
+            {
+                "text": "3.12.1",
+                "label": "VERSION",
+                "start": 35,
+                "end": 41
+            }
+        ]
+    },
+    {
+        "text": "После обновления Python до 15.4 перестали работать некоторые функции.",
+        "entities": [
+            {
+                "text": "Python",
+                "label": "PRODUCT",
+                "start": 17,
+                "end": 23
+            },
+            {
+                "text": "15.4",
+                "label": "VERSION",
+                "start": 27,
+                "end": 31
+            }
+        ]
+    },
+    {
+        "text": "Пользователь не может открыть файлы через Visual Studio Code 10.0.",
+        "entities": [
+            {
+                "text": "Visual Studio Code",
+                "label": "PRODUCT",
+                "start": 42,
+                "end": 60
+            },
+            {
+                "text": "10.0",
+                "label": "VERSION",
+                "start": 61,
+                "end": 65
+            }
+        ]
+    },
+    {
+        "text": "Пользователь жалуется на нестабильную работу Google Chrome 10.0.",
+        "entities": [
+            {
+                "text": "Google Chrome",
+                "label": "PRODUCT",
+                "start": 45,
+                "end": 58
+            },
+            {
+                "text": "10.0",
+                "label": "VERSION",
+                "start": 59,
+                "end": 63
+            }
+        ]
+    },
+    {
+        "text": "Пользователь не может открыть файлы через Microsoft Office 115.0.",
+        "entities": [
+            {
+                "text": "Microsoft Office",
+                "label": "PRODUCT",
+                "start": 42,
+                "end": 58
+            },
+            {
+                "text": "115.0",
+                "label": "VERSION",
+                "start": 59,
+                "end": 64
+            }
+        ]
+    },
+    {
+        "text": "Пользователь обнаружил ошибку после обновления Adobe Photoshop до 120.0.6099.110.",
+        "entities": [
+            {
+                "text": "Adobe Photoshop",
+                "label": "PRODUCT",
+                "start": 47,
+                "end": 62
+            },
+            {
+                "text": "120.0.6099.110",
+                "label": "VERSION",
+                "start": 66,
+                "end": 80
+            }
+        ]
+    },
+    {
+        "text": "При использовании Windows версии 15.4 возникла техническая проблема.",
+        "entities": [
+            {
+                "text": "Windows",
+                "label": "PRODUCT",
+                "start": 18,
+                "end": 25
+            },
+            {
+                "text": "15.4",
+                "label": "VERSION",
+                "start": 33,
+                "end": 37
+            }
+        ]
+    },
+    {
+        "text": "В работе Mozilla Firefox версии 1.90.2 обнаружена неисправность.",
+        "entities": [
+            {
+                "text": "Mozilla Firefox",
+                "label": "PRODUCT",
+                "start": 9,
+                "end": 24
+            },
+            {
+                "text": "1.90.2",
+                "label": "VERSION",
+                "start": 32,
+                "end": 38
+            }
+        ]
+    },
+    {
+        "text": "При использовании Microsoft Office версии 1.85.0 возникла техническая проблема.",
+        "entities": [
+            {
+                "text": "Microsoft Office",
+                "label": "PRODUCT",
+                "start": 18,
+                "end": 34
+            },
+            {
+                "text": "1.85.0",
+                "label": "VERSION",
+                "start": 42,
+                "end": 48
+            }
+        ]
+    },
+    {
+        "text": "После переустановки Windows версии 11.0 проблема сохранилась.",
+        "entities": [
+            {
+                "text": "Windows",
+                "label": "PRODUCT",
+                "start": 20,
+                "end": 27
+            },
+            {
+                "text": "11.0",
+                "label": "VERSION",
+                "start": 35,
+                "end": 39
+            }
+        ]
+    },
+    {
+        "text": "После установки версии 115.0 программа Visual Studio Code работает медленно.",
+        "entities": [
+            {
+                "text": "Visual Studio Code",
+                "label": "PRODUCT",
+                "start": 39,
+                "end": 57
+            },
+            {
+                "text": "115.0",
+                "label": "VERSION",
+                "start": 23,
+                "end": 28
+            }
+        ]
+    },
+    {
+        "text": "В Adobe Photoshop 16.0.17425.20176 наблюдается неожиданное завершение работы.",
+        "entities": [
+            {
+                "text": "Adobe Photoshop",
+                "label": "PRODUCT",
+                "start": 2,
+                "end": 17
+            },
+            {
+                "text": "16.0.17425.20176",
+                "label": "VERSION",
+                "start": 18,
+                "end": 34
+            }
+        ]
+    },
+    {
+        "text": "После обновления Windows до версии 15.4 возникла ошибка.",
+        "entities": [
+            {
+                "text": "Windows",
+                "label": "PRODUCT",
+                "start": 17,
+                "end": 24
+            },
+            {
+                "text": "15.4",
+                "label": "VERSION",
+                "start": 35,
+                "end": 39
+            }
+        ]
+    },
+    {
+        "text": "После установки версии 1.90.2 программа Mozilla Firefox работает медленно.",
+        "entities": [
+            {
+                "text": "Mozilla Firefox",
+                "label": "PRODUCT",
+                "start": 40,
+                "end": 55
+            },
+            {
+                "text": "1.90.2",
+                "label": "VERSION",
+                "start": 23,
+                "end": 29
+            }
+        ]
+    },
+    {
+        "text": "Пользователь жалуется на нестабильную работу Adobe Photoshop 115.0.",
+        "entities": [
+            {
+                "text": "Adobe Photoshop",
+                "label": "PRODUCT",
+                "start": 45,
+                "end": 60
+            },
+            {
+                "text": "115.0",
+                "label": "VERSION",
+                "start": 61,
+                "end": 66
+            }
+        ]
+    },
+    {
+        "text": "Требуется проверить ошибку в Visual Studio Code версии 1.85.0.",
+        "entities": [
+            {
+                "text": "Visual Studio Code",
+                "label": "PRODUCT",
+                "start": 29,
+                "end": 47
+            },
+            {
+                "text": "1.85.0",
+                "label": "VERSION",
+                "start": 55,
+                "end": 61
+            }
+        ]
+    },
+    {
+        "text": "При работе с Google Chrome 1.90.2 регулярно возникают ошибки.",
+        "entities": [
+            {
+                "text": "Google Chrome",
+                "label": "PRODUCT",
+                "start": 13,
+                "end": 26
+            },
+            {
+                "text": "1.90.2",
+                "label": "VERSION",
+                "start": 27,
+                "end": 33
+            }
+        ]
+    },
+    {
+        "text": "При обновлении 7-Zip до версии 115.0 произошла ошибка.",
+        "entities": [
+            {
+                "text": "7-Zip",
+                "label": "PRODUCT",
+                "start": 15,
+                "end": 20
+            },
+            {
+                "text": "115.0",
+                "label": "VERSION",
+                "start": 31,
+                "end": 36
+            }
+        ]
+    },
+    {
+        "text": "После обновления Mozilla Firefox до версии 1.85.0 возникла ошибка.",
+        "entities": [
+            {
+                "text": "Mozilla Firefox",
+                "label": "PRODUCT",
+                "start": 17,
+                "end": 32
+            },
+            {
+                "text": "1.85.0",
+                "label": "VERSION",
+                "start": 43,
+                "end": 49
+            }
+        ]
+    },
+    {
+        "text": "При работе с Microsoft Office 3.12.1 регулярно возникают ошибки.",
+        "entities": [
+            {
+                "text": "Microsoft Office",
+                "label": "PRODUCT",
+                "start": 13,
+                "end": 29
+            },
+            {
+                "text": "3.12.1",
+                "label": "VERSION",
+                "start": 30,
+                "end": 36
+            }
+        ]
+    },
+    {
+        "text": "Пользователь не может открыть файлы через Windows 10.0.",
+        "entities": [
+            {
+                "text": "Windows",
+                "label": "PRODUCT",
+                "start": 42,
+                "end": 49
+            },
+            {
+                "text": "10.0",
+                "label": "VERSION",
+                "start": 50,
+                "end": 54
+            }
+        ]
+    },
+    {
+        "text": "При запуске Microsoft Excel 3.12.1 появляется сообщение об ошибке.",
+        "entities": [
+            {
+                "text": "Microsoft Excel",
+                "label": "PRODUCT",
+                "start": 12,
+                "end": 27
+            },
+            {
+                "text": "3.12.1",
+                "label": "VERSION",
+                "start": 28,
+                "end": 34
+            }
+        ]
+    },
+    {
+        "text": "Пользователь сообщает о сбое в Windows версии 120.0.6099.110.",
+        "entities": [
+            {
+                "text": "Windows",
+                "label": "PRODUCT",
+                "start": 31,
+                "end": 38
+            },
+            {
+                "text": "120.0.6099.110",
+                "label": "VERSION",
+                "start": 46,
+                "end": 60
+            }
+        ]
+    },
+    {
+        "text": "После установки версии 1.90.2 программа Microsoft Excel работает медленно.",
+        "entities": [
+            {
+                "text": "Microsoft Excel",
+                "label": "PRODUCT",
+                "start": 40,
+                "end": 55
+            },
+            {
+                "text": "1.90.2",
+                "label": "VERSION",
+                "start": 23,
+                "end": 29
+            }
+        ]
+    },
+    {
+        "text": "После обновления Visual Studio Code до версии 10.0 возникла ошибка.",
+        "entities": [
+            {
+                "text": "Visual Studio Code",
+                "label": "PRODUCT",
+                "start": 17,
+                "end": 35
+            },
+            {
+                "text": "10.0",
+                "label": "VERSION",
+                "start": 46,
+                "end": 50
+            }
+        ]
+    },
+    {
+        "text": "В процессе работы Microsoft Excel версии 2.4.0 произошёл сбой.",
+        "entities": [
+            {
+                "text": "Microsoft Excel",
+                "label": "PRODUCT",
+                "start": 18,
+                "end": 33
+            },
+            {
+                "text": "2.4.0",
+                "label": "VERSION",
+                "start": 41,
+                "end": 46
+            }
+        ]
+    },
+    {
+        "text": "После установки Microsoft Excel 16.0.14332 программа перестала запускаться.",
+        "entities": [
+            {
+                "text": "Microsoft Excel",
+                "label": "PRODUCT",
+                "start": 16,
+                "end": 31
+            },
+            {
+                "text": "16.0.14332",
+                "label": "VERSION",
+                "start": 32,
+                "end": 42
+            }
+        ]
+    },
+    {
+        "text": "Пользователь обнаружил ошибку после обновления Microsoft Word до 10.0.",
+        "entities": [
+            {
+                "text": "Microsoft Word",
+                "label": "PRODUCT",
+                "start": 47,
+                "end": 61
+            },
+            {
+                "text": "10.0",
+                "label": "VERSION",
+                "start": 65,
+                "end": 69
+            }
+        ]
+    },
+    {
+        "text": "После перехода на Mozilla Firefox 16.0.14332 появилась проблема с загрузкой.",
+        "entities": [
+            {
+                "text": "Mozilla Firefox",
+                "label": "PRODUCT",
+                "start": 18,
+                "end": 33
+            },
+            {
+                "text": "16.0.14332",
+                "label": "VERSION",
+                "start": 34,
+                "end": 44
+            }
+        ]
+    },
+    {
+        "text": "После запуска Microsoft Office 122.0 пользователь столкнулся с неисправностью.",
+        "entities": [
+            {
+                "text": "Microsoft Office",
+                "label": "PRODUCT",
+                "start": 14,
+                "end": 30
+            },
+            {
+                "text": "122.0",
+                "label": "VERSION",
+                "start": 31,
+                "end": 36
+            }
+        ]
+    },
+    {
+        "text": "В работе Python версии 11.0 обнаружена неисправность.",
+        "entities": [
+            {
+                "text": "Python",
+                "label": "PRODUCT",
+                "start": 9,
+                "end": 15
+            },
+            {
+                "text": "11.0",
+                "label": "VERSION",
+                "start": 23,
+                "end": 27
+            }
+        ]
+    },
+    {
+        "text": "В процессе работы Mozilla Firefox версии 10.0 произошёл сбой.",
+        "entities": [
+            {
+                "text": "Mozilla Firefox",
+                "label": "PRODUCT",
+                "start": 18,
+                "end": 33
+            },
+            {
+                "text": "10.0",
+                "label": "VERSION",
+                "start": 41,
+                "end": 45
+            }
+        ]
+    },
+    {
+        "text": "После перехода на Mozilla Firefox 2.4.0 появилась проблема с загрузкой.",
+        "entities": [
+            {
+                "text": "Mozilla Firefox",
+                "label": "PRODUCT",
+                "start": 18,
+                "end": 33
+            },
+            {
+                "text": "2.4.0",
+                "label": "VERSION",
+                "start": 34,
+                "end": 39
+            }
+        ]
+    },
+    {
+        "text": "После обновления Microsoft Excel до 10.0 перестали работать некоторые функции.",
+        "entities": [
+            {
+                "text": "Microsoft Excel",
+                "label": "PRODUCT",
+                "start": 17,
+                "end": 32
+            },
+            {
+                "text": "10.0",
+                "label": "VERSION",
+                "start": 36,
+                "end": 40
+            }
+        ]
+    },
+    {
+        "text": "После перехода на Google Chrome 10.0 появилась проблема с загрузкой.",
+        "entities": [
+            {
+                "text": "Google Chrome",
+                "label": "PRODUCT",
+                "start": 18,
+                "end": 31
+            },
+            {
+                "text": "10.0",
+                "label": "VERSION",
+                "start": 32,
+                "end": 36
+            }
+        ]
+    },
+    {
+        "text": "Не удаётся корректно использовать Microsoft Word версии 2.4.0.",
+        "entities": [
+            {
+                "text": "Microsoft Word",
+                "label": "PRODUCT",
+                "start": 34,
+                "end": 48
+            },
+            {
+                "text": "2.4.0",
+                "label": "VERSION",
+                "start": 56,
+                "end": 61
+            }
+        ]
+    },
+    {
+        "text": "Не удаётся корректно использовать Microsoft Office версии 10.0.",
+        "entities": [
+            {
+                "text": "Microsoft Office",
+                "label": "PRODUCT",
+                "start": 34,
+                "end": 50
+            },
+            {
+                "text": "10.0",
+                "label": "VERSION",
+                "start": 58,
+                "end": 62
+            }
+        ]
+    },
+    {
+        "text": "Не удаётся корректно использовать Windows версии 1.85.0.",
+        "entities": [
+            {
+                "text": "Windows",
+                "label": "PRODUCT",
+                "start": 34,
+                "end": 41
+            },
+            {
+                "text": "1.85.0",
+                "label": "VERSION",
+                "start": 49,
+                "end": 55
+            }
+        ]
+    },
+    {
+        "text": "Пользователь не может открыть файлы через PostgreSQL 16.0.17425.20176.",
+        "entities": [
+            {
+                "text": "PostgreSQL",
+                "label": "PRODUCT",
+                "start": 42,
+                "end": 52
+            },
+            {
+                "text": "16.0.17425.20176",
+                "label": "VERSION",
+                "start": 53,
+                "end": 69
+            }
+        ]
+    },
+    {
+        "text": "При работе с Windows 16.0.17425.20176 регулярно возникают ошибки.",
+        "entities": [
+            {
+                "text": "Windows",
+                "label": "PRODUCT",
+                "start": 13,
+                "end": 20
+            },
+            {
+                "text": "16.0.17425.20176",
+                "label": "VERSION",
+                "start": 21,
+                "end": 37
+            }
+        ]
+    },
+    {
+        "text": "Пользователь обнаружил ошибку после обновления Mozilla Firefox до 115.0.",
+        "entities": [
+            {
+                "text": "Mozilla Firefox",
+                "label": "PRODUCT",
+                "start": 47,
+                "end": 62
+            },
+            {
+                "text": "115.0",
+                "label": "VERSION",
+                "start": 66,
+                "end": 71
+            }
+        ]
+    },
+    {
+        "text": "После переустановки Visual Studio Code версии 11.0 проблема сохранилась.",
+        "entities": [
+            {
+                "text": "Visual Studio Code",
+                "label": "PRODUCT",
+                "start": 20,
+                "end": 38
+            },
+            {
+                "text": "11.0",
+                "label": "VERSION",
+                "start": 46,
+                "end": 50
+            }
+        ]
+    },
+    {
+        "text": "Пользователь не может открыть файлы через Adobe Photoshop 115.0.",
+        "entities": [
+            {
+                "text": "Adobe Photoshop",
+                "label": "PRODUCT",
+                "start": 42,
+                "end": 57
+            },
+            {
+                "text": "115.0",
+                "label": "VERSION",
+                "start": 58,
+                "end": 63
+            }
+        ]
+    },
+    {
+        "text": "После запуска 7-Zip 1.90.2 пользователь столкнулся с неисправностью.",
+        "entities": [
+            {
+                "text": "7-Zip",
+                "label": "PRODUCT",
+                "start": 14,
+                "end": 19
+            },
+            {
+                "text": "1.90.2",
+                "label": "VERSION",
+                "start": 20,
+                "end": 26
+            }
+        ]
+    },
+    {
+        "text": "Пользователь жалуется на нестабильную работу Opera 1.90.2.",
+        "entities": [
+            {
+                "text": "Opera",
+                "label": "PRODUCT",
+                "start": 45,
+                "end": 50
+            },
+            {
+                "text": "1.90.2",
+                "label": "VERSION",
+                "start": 51,
+                "end": 57
+            }
+        ]
+    },
+    {
+        "text": "В работе Opera версии 3.12.1 обнаружена неисправность.",
+        "entities": [
+            {
+                "text": "Opera",
+                "label": "PRODUCT",
+                "start": 9,
+                "end": 14
+            },
+            {
+                "text": "3.12.1",
+                "label": "VERSION",
+                "start": 22,
+                "end": 28
+            }
+        ]
+    },
+    {
+        "text": "После перехода на PostgreSQL 16.0.14332 появилась проблема с загрузкой.",
+        "entities": [
+            {
+                "text": "PostgreSQL",
+                "label": "PRODUCT",
+                "start": 18,
+                "end": 28
+            },
+            {
+                "text": "16.0.14332",
+                "label": "VERSION",
+                "start": 29,
+                "end": 39
+            }
+        ]
+    },
+    {
+        "text": "При работе с Microsoft Office 10.0 регулярно возникают ошибки.",
+        "entities": [
+            {
+                "text": "Microsoft Office",
+                "label": "PRODUCT",
+                "start": 13,
+                "end": 29
+            },
+            {
+                "text": "10.0",
+                "label": "VERSION",
+                "start": 30,
+                "end": 34
+            }
+        ]
+    },
+    {
+        "text": "В версии 16.0.17425.20176 программы 7-Zip обнаружен сбой.",
+        "entities": [
+            {
+                "text": "7-Zip",
+                "label": "PRODUCT",
+                "start": 36,
+                "end": 41
+            },
+            {
+                "text": "16.0.17425.20176",
+                "label": "VERSION",
+                "start": 9,
+                "end": 25
+            }
+        ]
+    },
+    {
+        "text": "В Python версии 3.12.1 не работает основная функция.",
+        "entities": [
+            {
+                "text": "Python",
+                "label": "PRODUCT",
+                "start": 2,
+                "end": 8
+            },
+            {
+                "text": "3.12.1",
+                "label": "VERSION",
+                "start": 16,
+                "end": 22
+            }
+        ]
+    },
+    {
+        "text": "Программа Google Chrome версии 11.0 зависает при запуске.",
+        "entities": [
+            {
+                "text": "Google Chrome",
+                "label": "PRODUCT",
+                "start": 10,
+                "end": 23
+            },
+            {
+                "text": "11.0",
+                "label": "VERSION",
+                "start": 31,
+                "end": 35
+            }
+        ]
+    },
+    {
+        "text": "После обновления до 16.0.14332 в программе Microsoft Office возникли проблемы.",
+        "entities": [
+            {
+                "text": "Microsoft Office",
+                "label": "PRODUCT",
+                "start": 43,
+                "end": 59
+            },
+            {
+                "text": "16.0.14332",
+                "label": "VERSION",
+                "start": 20,
+                "end": 30
+            }
+        ]
+    },
+    {
+        "text": "После запуска 7-Zip 1.85.0 пользователь столкнулся с неисправностью.",
+        "entities": [
+            {
+                "text": "7-Zip",
+                "label": "PRODUCT",
+                "start": 14,
+                "end": 19
+            },
+            {
+                "text": "1.85.0",
+                "label": "VERSION",
+                "start": 20,
+                "end": 26
+            }
+        ]
+    },
+    {
+        "text": "После перехода на Python 11.0 появилась проблема с загрузкой.",
+        "entities": [
+            {
+                "text": "Python",
+                "label": "PRODUCT",
+                "start": 18,
+                "end": 24
+            },
+            {
+                "text": "11.0",
+                "label": "VERSION",
+                "start": 25,
+                "end": 29
+            }
+        ]
+    },
+    {
+        "text": "В Microsoft Excel версии 11.0 не работает основная функция.",
+        "entities": [
+            {
+                "text": "Microsoft Excel",
+                "label": "PRODUCT",
+                "start": 2,
+                "end": 17
+            },
+            {
+                "text": "11.0",
+                "label": "VERSION",
+                "start": 25,
+                "end": 29
+            }
+        ]
+    },
+    {
+        "text": "После запуска 7-Zip 16.0.17425.20176 пользователь столкнулся с неисправностью.",
+        "entities": [
+            {
+                "text": "7-Zip",
+                "label": "PRODUCT",
+                "start": 14,
+                "end": 19
+            },
+            {
+                "text": "16.0.17425.20176",
+                "label": "VERSION",
+                "start": 20,
+                "end": 36
+            }
+        ]
+    },
+    {
+        "text": "После перехода на Adobe Photoshop 16.0.17425.20176 появилась проблема с загрузкой.",
+        "entities": [
+            {
+                "text": "Adobe Photoshop",
+                "label": "PRODUCT",
+                "start": 18,
+                "end": 33
+            },
+            {
+                "text": "16.0.17425.20176",
+                "label": "VERSION",
+                "start": 34,
+                "end": 50
+            }
+        ]
+    },
+    {
+        "text": "После обновления Visual Studio Code до 16.0.17425.20176 перестали работать некоторые функции.",
+        "entities": [
+            {
+                "text": "Visual Studio Code",
+                "label": "PRODUCT",
+                "start": 17,
+                "end": 35
+            },
+            {
+                "text": "16.0.17425.20176",
+                "label": "VERSION",
+                "start": 39,
+                "end": 55
+            }
+        ]
+    },
+    {
+        "text": "Пользователь жалуется на нестабильную работу Google Chrome 1.85.0.",
+        "entities": [
+            {
+                "text": "Google Chrome",
+                "label": "PRODUCT",
+                "start": 45,
+                "end": 58
+            },
+            {
+                "text": "1.85.0",
+                "label": "VERSION",
+                "start": 59,
+                "end": 65
+            }
+        ]
+    },
+    {
+        "text": "Пользователь жалуется на нестабильную работу Python 122.0.",
+        "entities": [
+            {
+                "text": "Python",
+                "label": "PRODUCT",
+                "start": 45,
+                "end": 51
+            },
+            {
+                "text": "122.0",
+                "label": "VERSION",
+                "start": 52,
+                "end": 57
+            }
+        ]
+    },
+    {
+        "text": "Пользователь жалуется на нестабильную работу Visual Studio Code 122.0.",
+        "entities": [
+            {
+                "text": "Visual Studio Code",
+                "label": "PRODUCT",
+                "start": 45,
+                "end": 63
+            },
+            {
+                "text": "122.0",
+                "label": "VERSION",
+                "start": 64,
+                "end": 69
+            }
+        ]
+    },
+    {
+        "text": "После перехода на Opera 1.90.2 появилась проблема с загрузкой.",
+        "entities": [
+            {
+                "text": "Opera",
+                "label": "PRODUCT",
+                "start": 18,
+                "end": 23
+            },
+            {
+                "text": "1.90.2",
+                "label": "VERSION",
+                "start": 24,
+                "end": 30
+            }
+        ]
+    },
+    {
+        "text": "При работе с Opera 3.12.1 регулярно возникают ошибки.",
+        "entities": [
+            {
+                "text": "Opera",
+                "label": "PRODUCT",
+                "start": 13,
+                "end": 18
+            },
+            {
+                "text": "3.12.1",
+                "label": "VERSION",
+                "start": 19,
+                "end": 25
+            }
+        ]
+    },
+    {
+        "text": "После переустановки Visual Studio Code версии 122.0 проблема сохранилась.",
+        "entities": [
+            {
+                "text": "Visual Studio Code",
+                "label": "PRODUCT",
+                "start": 20,
+                "end": 38
+            },
+            {
+                "text": "122.0",
+                "label": "VERSION",
+                "start": 46,
+                "end": 51
+            }
+        ]
+    },
+    {
+        "text": "Требуется проверить ошибку в Microsoft Word версии 1.90.2.",
+        "entities": [
+            {
+                "text": "Microsoft Word",
+                "label": "PRODUCT",
+                "start": 29,
+                "end": 43
+            },
+            {
+                "text": "1.90.2",
+                "label": "VERSION",
+                "start": 51,
+                "end": 57
+            }
+        ]
+    },
+    {
+        "text": "Пользователь сообщает о сбое в Windows версии 15.4.",
+        "entities": [
+            {
+                "text": "Windows",
+                "label": "PRODUCT",
+                "start": 31,
+                "end": 38
+            },
+            {
+                "text": "15.4",
+                "label": "VERSION",
+                "start": 46,
+                "end": 50
+            }
+        ]
+    },
+    {
+        "text": "При использовании 7-Zip версии 11.0 возникла техническая проблема.",
+        "entities": [
+            {
+                "text": "7-Zip",
+                "label": "PRODUCT",
+                "start": 18,
+                "end": 23
+            },
+            {
+                "text": "11.0",
+                "label": "VERSION",
+                "start": 31,
+                "end": 35
+            }
+        ]
+    },
+    {
+        "text": "Пользователь сообщает о сбое в Google Chrome версии 1.90.2.",
+        "entities": [
+            {
+                "text": "Google Chrome",
+                "label": "PRODUCT",
+                "start": 31,
+                "end": 44
+            },
+            {
+                "text": "1.90.2",
+                "label": "VERSION",
+                "start": 52,
+                "end": 58
+            }
+        ]
+    },
+    {
+        "text": "После обновления Windows до 115.0 перестали работать некоторые функции.",
+        "entities": [
+            {
+                "text": "Windows",
+                "label": "PRODUCT",
+                "start": 17,
+                "end": 24
+            },
+            {
+                "text": "115.0",
+                "label": "VERSION",
+                "start": 28,
+                "end": 33
+            }
+        ]
+    },
+    {
+        "text": "Пользователь жалуется на нестабильную работу Microsoft Excel 11.0.",
+        "entities": [
+            {
+                "text": "Microsoft Excel",
+                "label": "PRODUCT",
+                "start": 45,
+                "end": 60
+            },
+            {
+                "text": "11.0",
+                "label": "VERSION",
+                "start": 61,
+                "end": 65
+            }
+        ]
+    },
+    {
+        "text": "Не удаётся корректно использовать Adobe Photoshop версии 10.0.",
+        "entities": [
+            {
+                "text": "Adobe Photoshop",
+                "label": "PRODUCT",
+                "start": 34,
+                "end": 49
+            },
+            {
+                "text": "10.0",
+                "label": "VERSION",
+                "start": 57,
+                "end": 61
+            }
+        ]
+    },
+    {
+        "text": "Пользователь сообщает о сбое в Visual Studio Code версии 16.0.17425.20176.",
+        "entities": [
+            {
+                "text": "Visual Studio Code",
+                "label": "PRODUCT",
+                "start": 31,
+                "end": 49
+            },
+            {
+                "text": "16.0.17425.20176",
+                "label": "VERSION",
+                "start": 57,
+                "end": 73
+            }
+        ]
+    },
+    {
+        "text": "В работе Adobe Photoshop версии 3.12.1 обнаружена неисправность.",
+        "entities": [
+            {
+                "text": "Adobe Photoshop",
+                "label": "PRODUCT",
+                "start": 9,
+                "end": 24
+            },
+            {
+                "text": "3.12.1",
+                "label": "VERSION",
+                "start": 32,
+                "end": 38
+            }
+        ]
+    },
+    {
+        "text": "После обновления Microsoft Word до 122.0 перестали работать некоторые функции.",
+        "entities": [
+            {
+                "text": "Microsoft Word",
+                "label": "PRODUCT",
+                "start": 17,
+                "end": 31
+            },
+            {
+                "text": "122.0",
+                "label": "VERSION",
+                "start": 35,
+                "end": 40
+            }
+        ]
+    },
+    {
+        "text": "После переустановки 7-Zip версии 122.0 проблема сохранилась.",
+        "entities": [
+            {
+                "text": "7-Zip",
+                "label": "PRODUCT",
+                "start": 20,
+                "end": 25
+            },
+            {
+                "text": "122.0",
+                "label": "VERSION",
+                "start": 33,
+                "end": 38
+            }
+        ]
+    },
+    {
+        "text": "Пользователь жалуется на нестабильную работу Mozilla Firefox 10.0.",
+        "entities": [
+            {
+                "text": "Mozilla Firefox",
+                "label": "PRODUCT",
+                "start": 45,
+                "end": 60
+            },
+            {
+                "text": "10.0",
+                "label": "VERSION",
+                "start": 61,
+                "end": 65
+            }
+        ]
+    },
+    {
+        "text": "После перехода на Microsoft Excel 15.4 появилась проблема с загрузкой.",
+        "entities": [
+            {
+                "text": "Microsoft Excel",
+                "label": "PRODUCT",
+                "start": 18,
+                "end": 33
+            },
+            {
+                "text": "15.4",
+                "label": "VERSION",
+                "start": 34,
+                "end": 38
+            }
+        ]
+    },
+    {
+        "text": "После установки Google Chrome 1.85.0 программа перестала запускаться.",
+        "entities": [
+            {
+                "text": "Google Chrome",
+                "label": "PRODUCT",
+                "start": 16,
+                "end": 29
+            },
+            {
+                "text": "1.85.0",
+                "label": "VERSION",
+                "start": 30,
+                "end": 36
+            }
+        ]
+    },
+    {
+        "text": "При запуске PostgreSQL 115.0 появляется сообщение об ошибке.",
+        "entities": [
+            {
+                "text": "PostgreSQL",
+                "label": "PRODUCT",
+                "start": 12,
+                "end": 22
+            },
+            {
+                "text": "115.0",
+                "label": "VERSION",
+                "start": 23,
+                "end": 28
+            }
+        ]
+    },
+    {
+        "text": "После перехода на Python 1.90.2 появилась проблема с загрузкой.",
+        "entities": [
+            {
+                "text": "Python",
+                "label": "PRODUCT",
+                "start": 18,
+                "end": 24
+            },
+            {
+                "text": "1.90.2",
+                "label": "VERSION",
+                "start": 25,
+                "end": 31
+            }
+        ]
+    },
+    {
+        "text": "После обновления Mozilla Firefox до версии 10.0 возникла ошибка.",
+        "entities": [
+            {
+                "text": "Mozilla Firefox",
+                "label": "PRODUCT",
+                "start": 17,
+                "end": 32
+            },
+            {
+                "text": "10.0",
+                "label": "VERSION",
+                "start": 43,
+                "end": 47
+            }
+        ]
+    },
+    {
+        "text": "После установки версии 11.0 программа Microsoft Word работает медленно.",
+        "entities": [
+            {
+                "text": "Microsoft Word",
+                "label": "PRODUCT",
+                "start": 38,
+                "end": 52
+            },
+            {
+                "text": "11.0",
+                "label": "VERSION",
+                "start": 23,
+                "end": 27
+            }
+        ]
+    },
+    {
+        "text": "После установки Adobe Photoshop 16.0.17425.20176 программа перестала запускаться.",
+        "entities": [
+            {
+                "text": "Adobe Photoshop",
+                "label": "PRODUCT",
+                "start": 16,
+                "end": 31
+            },
+            {
+                "text": "16.0.17425.20176",
+                "label": "VERSION",
+                "start": 32,
+                "end": 48
+            }
+        ]
+    },
+    {
+        "text": "После обновления до 120.0.6099.110 в программе PostgreSQL возникли проблемы.",
+        "entities": [
+            {
+                "text": "PostgreSQL",
+                "label": "PRODUCT",
+                "start": 47,
+                "end": 57
+            },
+            {
+                "text": "120.0.6099.110",
+                "label": "VERSION",
+                "start": 20,
+                "end": 34
+            }
+        ]
+    },
+    {
+        "text": "После обновления Opera до версии 16.0.14332 возникла ошибка.",
+        "entities": [
+            {
+                "text": "Opera",
+                "label": "PRODUCT",
+                "start": 17,
+                "end": 22
+            },
+            {
+                "text": "16.0.14332",
+                "label": "VERSION",
+                "start": 33,
+                "end": 43
+            }
+        ]
+    },
+    {
+        "text": "В версии 1.90.2 программы Opera обнаружен сбой.",
+        "entities": [
+            {
+                "text": "Opera",
+                "label": "PRODUCT",
+                "start": 26,
+                "end": 31
+            },
+            {
+                "text": "1.90.2",
+                "label": "VERSION",
+                "start": 9,
+                "end": 15
+            }
+        ]
+    },
+    {
+        "text": "В PostgreSQL версии 3.12.1 не работает основная функция.",
+        "entities": [
+            {
+                "text": "PostgreSQL",
+                "label": "PRODUCT",
+                "start": 2,
+                "end": 12
+            },
+            {
+                "text": "3.12.1",
+                "label": "VERSION",
+                "start": 20,
+                "end": 26
+            }
+        ]
+    },
+    {
+        "text": "В Microsoft Word 3.12.1 наблюдается неожиданное завершение работы.",
+        "entities": [
+            {
+                "text": "Microsoft Word",
+                "label": "PRODUCT",
+                "start": 2,
+                "end": 16
+            },
+            {
+                "text": "3.12.1",
+                "label": "VERSION",
+                "start": 17,
+                "end": 23
+            }
+        ]
+    },
+    {
+        "text": "При использовании Microsoft Word версии 15.4 возникла техническая проблема.",
+        "entities": [
+            {
+                "text": "Microsoft Word",
+                "label": "PRODUCT",
+                "start": 18,
+                "end": 32
+            },
+            {
+                "text": "15.4",
+                "label": "VERSION",
+                "start": 40,
+                "end": 44
+            }
+        ]
+    },
+    {
+        "text": "В работе Google Chrome версии 11.0 обнаружена неисправность.",
+        "entities": [
+            {
+                "text": "Google Chrome",
+                "label": "PRODUCT",
+                "start": 9,
+                "end": 22
+            },
+            {
+                "text": "11.0",
+                "label": "VERSION",
+                "start": 30,
+                "end": 34
+            }
+        ]
+    },
+    {
+        "text": "В процессе работы Visual Studio Code версии 2.4.0 произошёл сбой.",
+        "entities": [
+            {
+                "text": "Visual Studio Code",
+                "label": "PRODUCT",
+                "start": 18,
+                "end": 36
+            },
+            {
+                "text": "2.4.0",
+                "label": "VERSION",
+                "start": 44,
+                "end": 49
+            }
+        ]
+    },
+    {
+        "text": "После запуска Mozilla Firefox 15.4 пользователь столкнулся с неисправностью.",
+        "entities": [
+            {
+                "text": "Mozilla Firefox",
+                "label": "PRODUCT",
+                "start": 14,
+                "end": 29
+            },
+            {
+                "text": "15.4",
+                "label": "VERSION",
+                "start": 30,
+                "end": 34
+            }
+        ]
+    },
+    {
+        "text": "Программа Windows версии 115.0 зависает при запуске.",
+        "entities": [
+            {
+                "text": "Windows",
+                "label": "PRODUCT",
+                "start": 10,
+                "end": 17
+            },
+            {
+                "text": "115.0",
+                "label": "VERSION",
+                "start": 25,
+                "end": 30
+            }
+        ]
+    },
+    {
+        "text": "Пользователь обнаружил ошибку после обновления Google Chrome до 122.0.",
+        "entities": [
+            {
+                "text": "Google Chrome",
+                "label": "PRODUCT",
+                "start": 47,
+                "end": 60
+            },
+            {
+                "text": "122.0",
+                "label": "VERSION",
+                "start": 64,
+                "end": 69
+            }
+        ]
+    },
+    {
+        "text": "Программа Windows версии 10.0 зависает при запуске.",
+        "entities": [
+            {
+                "text": "Windows",
+                "label": "PRODUCT",
+                "start": 10,
+                "end": 17
+            },
+            {
+                "text": "10.0",
+                "label": "VERSION",
+                "start": 25,
+                "end": 29
+            }
+        ]
+    },
+    {
+        "text": "После запуска Mozilla Firefox 11.0 пользователь столкнулся с неисправностью.",
+        "entities": [
+            {
+                "text": "Mozilla Firefox",
+                "label": "PRODUCT",
+                "start": 14,
+                "end": 29
+            },
+            {
+                "text": "11.0",
+                "label": "VERSION",
+                "start": 30,
+                "end": 34
+            }
+        ]
+    },
+    {
+        "text": "После переустановки Visual Studio Code версии 115.0 проблема сохранилась.",
+        "entities": [
+            {
+                "text": "Visual Studio Code",
+                "label": "PRODUCT",
+                "start": 20,
+                "end": 38
+            },
+            {
+                "text": "115.0",
+                "label": "VERSION",
+                "start": 46,
+                "end": 51
+            }
+        ]
+    },
+    {
+        "text": "Пользователь жалуется на нестабильную работу Visual Studio Code 15.4.",
+        "entities": [
+            {
+                "text": "Visual Studio Code",
+                "label": "PRODUCT",
+                "start": 45,
+                "end": 63
+            },
+            {
+                "text": "15.4",
+                "label": "VERSION",
+                "start": 64,
+                "end": 68
+            }
+        ]
+    },
+    {
+        "text": "В Python 122.0 наблюдается неожиданное завершение работы.",
+        "entities": [
+            {
+                "text": "Python",
+                "label": "PRODUCT",
+                "start": 2,
+                "end": 8
+            },
+            {
+                "text": "122.0",
+                "label": "VERSION",
+                "start": 9,
+                "end": 14
+            }
+        ]
+    },
+    {
+        "text": "При работе с 7-Zip 16.0.17425.20176 регулярно возникают ошибки.",
+        "entities": [
+            {
+                "text": "7-Zip",
+                "label": "PRODUCT",
+                "start": 13,
+                "end": 18
+            },
+            {
+                "text": "16.0.17425.20176",
+                "label": "VERSION",
+                "start": 19,
+                "end": 35
+            }
+        ]
+    },
+    {
+        "text": "После установки Mozilla Firefox 16.0.14332 программа перестала запускаться.",
+        "entities": [
+            {
+                "text": "Mozilla Firefox",
+                "label": "PRODUCT",
+                "start": 16,
+                "end": 31
+            },
+            {
+                "text": "16.0.14332",
+                "label": "VERSION",
+                "start": 32,
+                "end": 42
+            }
+        ]
+    },
+    {
+        "text": "При запуске Windows 2.4.0 появляется сообщение об ошибке.",
+        "entities": [
+            {
+                "text": "Windows",
+                "label": "PRODUCT",
+                "start": 12,
+                "end": 19
+            },
+            {
+                "text": "2.4.0",
+                "label": "VERSION",
+                "start": 20,
+                "end": 25
+            }
+        ]
+    },
+    {
+        "text": "Пользователь сообщает о сбое в Python версии 122.0.",
+        "entities": [
+            {
+                "text": "Python",
+                "label": "PRODUCT",
+                "start": 31,
+                "end": 37
+            },
+            {
+                "text": "122.0",
+                "label": "VERSION",
+                "start": 45,
+                "end": 50
+            }
+        ]
+    },
+    {
+        "text": "После установки 7-Zip 15.4 программа перестала запускаться.",
+        "entities": [
+            {
+                "text": "7-Zip",
+                "label": "PRODUCT",
+                "start": 16,
+                "end": 21
+            },
+            {
+                "text": "15.4",
+                "label": "VERSION",
+                "start": 22,
+                "end": 26
+            }
+        ]
+    },
+    {
+        "text": "При работе с Windows 16.0.14332 регулярно возникают ошибки.",
+        "entities": [
+            {
+                "text": "Windows",
+                "label": "PRODUCT",
+                "start": 13,
+                "end": 20
+            },
+            {
+                "text": "16.0.14332",
+                "label": "VERSION",
+                "start": 21,
+                "end": 31
+            }
+        ]
+    },
+    {
+        "text": "В работе PostgreSQL версии 16.0.14332 обнаружена неисправность.",
+        "entities": [
+            {
+                "text": "PostgreSQL",
+                "label": "PRODUCT",
+                "start": 9,
+                "end": 19
+            },
+            {
+                "text": "16.0.14332",
+                "label": "VERSION",
+                "start": 27,
+                "end": 37
+            }
+        ]
+    },
+    {
+        "text": "Программа PostgreSQL версии 122.0 зависает при запуске.",
+        "entities": [
+            {
+                "text": "PostgreSQL",
+                "label": "PRODUCT",
+                "start": 10,
+                "end": 20
+            },
+            {
+                "text": "122.0",
+                "label": "VERSION",
+                "start": 28,
+                "end": 33
+            }
+        ]
+    },
+    {
+        "text": "Пользователь жалуется на нестабильную работу Adobe Photoshop 1.90.2.",
+        "entities": [
+            {
+                "text": "Adobe Photoshop",
+                "label": "PRODUCT",
+                "start": 45,
+                "end": 60
+            },
+            {
+                "text": "1.90.2",
+                "label": "VERSION",
+                "start": 61,
+                "end": 67
+            }
+        ]
+    },
+    {
+        "text": "После запуска Microsoft Word 16.0.14332 пользователь столкнулся с неисправностью.",
+        "entities": [
+            {
+                "text": "Microsoft Word",
+                "label": "PRODUCT",
+                "start": 14,
+                "end": 28
+            },
+            {
+                "text": "16.0.14332",
+                "label": "VERSION",
+                "start": 29,
+                "end": 39
+            }
+        ]
+    },
+    {
+        "text": "После перехода на PostgreSQL 115.0 появилась проблема с загрузкой.",
+        "entities": [
+            {
+                "text": "PostgreSQL",
+                "label": "PRODUCT",
+                "start": 18,
+                "end": 28
+            },
+            {
+                "text": "115.0",
+                "label": "VERSION",
+                "start": 29,
+                "end": 34
+            }
+        ]
+    },
+    {
+        "text": "Пользователь жалуется на нестабильную работу Google Chrome 11.0.",
+        "entities": [
+            {
+                "text": "Google Chrome",
+                "label": "PRODUCT",
+                "start": 45,
+                "end": 58
+            },
+            {
+                "text": "11.0",
+                "label": "VERSION",
+                "start": 59,
+                "end": 63
+            }
+        ]
+    },
+    {
+        "text": "Пользователь не может открыть файлы через Adobe Photoshop 2.4.0.",
+        "entities": [
+            {
+                "text": "Adobe Photoshop",
+                "label": "PRODUCT",
+                "start": 42,
+                "end": 57
+            },
+            {
+                "text": "2.4.0",
+                "label": "VERSION",
+                "start": 58,
+                "end": 63
+            }
+        ]
+    },
+    {
+        "text": "В Windows 16.0.17425.20176 наблюдается неожиданное завершение работы.",
+        "entities": [
+            {
+                "text": "Windows",
+                "label": "PRODUCT",
+                "start": 2,
+                "end": 9
+            },
+            {
+                "text": "16.0.17425.20176",
+                "label": "VERSION",
+                "start": 10,
+                "end": 26
+            }
+        ]
+    },
+    {
+        "text": "После переустановки 7-Zip версии 1.90.2 проблема сохранилась.",
+        "entities": [
+            {
+                "text": "7-Zip",
+                "label": "PRODUCT",
+                "start": 20,
+                "end": 25
+            },
+            {
+                "text": "1.90.2",
+                "label": "VERSION",
+                "start": 33,
+                "end": 39
+            }
+        ]
+    },
+    {
+        "text": "Необходимо устранить неполадку в Microsoft Office 16.0.14332.",
+        "entities": [
+            {
+                "text": "Microsoft Office",
+                "label": "PRODUCT",
+                "start": 33,
+                "end": 49
+            },
+            {
+                "text": "16.0.14332",
+                "label": "VERSION",
+                "start": 50,
+                "end": 60
+            }
+        ]
+    },
+    {
+        "text": "Программа 7-Zip версии 1.85.0 зависает при запуске.",
+        "entities": [
+            {
+                "text": "7-Zip",
+                "label": "PRODUCT",
+                "start": 10,
+                "end": 15
+            },
+            {
+                "text": "1.85.0",
+                "label": "VERSION",
+                "start": 23,
+                "end": 29
+            }
+        ]
+    },
+    {
+        "text": "Требуется проверить ошибку в Visual Studio Code версии 10.0.",
+        "entities": [
+            {
+                "text": "Visual Studio Code",
+                "label": "PRODUCT",
+                "start": 29,
+                "end": 47
+            },
+            {
+                "text": "10.0",
+                "label": "VERSION",
+                "start": 55,
+                "end": 59
+            }
+        ]
+    },
+    {
+        "text": "В процессе работы Adobe Photoshop версии 3.12.1 произошёл сбой.",
+        "entities": [
+            {
+                "text": "Adobe Photoshop",
+                "label": "PRODUCT",
+                "start": 18,
+                "end": 33
+            },
+            {
+                "text": "3.12.1",
+                "label": "VERSION",
+                "start": 41,
+                "end": 47
+            }
+        ]
+    },
+    {
+        "text": "Требуется проверить ошибку в Google Chrome версии 3.12.1.",
+        "entities": [
+            {
+                "text": "Google Chrome",
+                "label": "PRODUCT",
+                "start": 29,
+                "end": 42
+            },
+            {
+                "text": "3.12.1",
+                "label": "VERSION",
+                "start": 50,
+                "end": 56
+            }
+        ]
+    },
+    {
+        "text": "При работе с Microsoft Office 115.0 регулярно возникают ошибки.",
+        "entities": [
+            {
+                "text": "Microsoft Office",
+                "label": "PRODUCT",
+                "start": 13,
+                "end": 29
+            },
+            {
+                "text": "115.0",
+                "label": "VERSION",
+                "start": 30,
+                "end": 35
+            }
+        ]
+    },
+    {
+        "text": "Программа Microsoft Office версии 11.0 зависает при запуске.",
+        "entities": [
+            {
+                "text": "Microsoft Office",
+                "label": "PRODUCT",
+                "start": 10,
+                "end": 26
+            },
+            {
+                "text": "11.0",
+                "label": "VERSION",
+                "start": 34,
+                "end": 38
+            }
+        ]
+    },
+    {
+        "text": "После обновления Microsoft Word до версии 122.0 возникла ошибка.",
+        "entities": [
+            {
+                "text": "Microsoft Word",
+                "label": "PRODUCT",
+                "start": 17,
+                "end": 31
+            },
+            {
+                "text": "122.0",
+                "label": "VERSION",
+                "start": 42,
+                "end": 47
+            }
+        ]
+    },
+    {
+        "text": "Пользователь сообщает о сбое в Microsoft Excel версии 122.0.",
+        "entities": [
+            {
+                "text": "Microsoft Excel",
+                "label": "PRODUCT",
+                "start": 31,
+                "end": 46
+            },
+            {
+                "text": "122.0",
+                "label": "VERSION",
+                "start": 54,
+                "end": 59
+            }
+        ]
+    },
+    {
+        "text": "После установки Microsoft Excel 11.0 программа перестала запускаться.",
+        "entities": [
+            {
+                "text": "Microsoft Excel",
+                "label": "PRODUCT",
+                "start": 16,
+                "end": 31
+            },
+            {
+                "text": "11.0",
+                "label": "VERSION",
+                "start": 32,
+                "end": 36
+            }
+        ]
+    },
+    {
+        "text": "При запуске PostgreSQL 11.0 появляется сообщение об ошибке.",
+        "entities": [
+            {
+                "text": "PostgreSQL",
+                "label": "PRODUCT",
+                "start": 12,
+                "end": 22
+            },
+            {
+                "text": "11.0",
+                "label": "VERSION",
+                "start": 23,
+                "end": 27
+            }
+        ]
+    },
+    {
+        "text": "После запуска 7-Zip 120.0.6099.110 пользователь столкнулся с неисправностью.",
+        "entities": [
+            {
+                "text": "7-Zip",
+                "label": "PRODUCT",
+                "start": 14,
+                "end": 19
+            },
+            {
+                "text": "120.0.6099.110",
+                "label": "VERSION",
+                "start": 20,
+                "end": 34
+            }
+        ]
+    },
+    {
+        "text": "Пользователь сообщает о сбое в Microsoft Office версии 120.0.6099.110.",
+        "entities": [
+            {
+                "text": "Microsoft Office",
+                "label": "PRODUCT",
+                "start": 31,
+                "end": 47
+            },
+            {
+                "text": "120.0.6099.110",
+                "label": "VERSION",
+                "start": 55,
+                "end": 69
+            }
+        ]
+    },
+    {
+        "text": "Пользователь жалуется на нестабильную работу Opera 3.12.1.",
+        "entities": [
+            {
+                "text": "Opera",
+                "label": "PRODUCT",
+                "start": 45,
+                "end": 50
+            },
+            {
+                "text": "3.12.1",
+                "label": "VERSION",
+                "start": 51,
+                "end": 57
+            }
+        ]
+    },
+    {
+        "text": "При работе с Microsoft Office 1.90.2 регулярно возникают ошибки.",
+        "entities": [
+            {
+                "text": "Microsoft Office",
+                "label": "PRODUCT",
+                "start": 13,
+                "end": 29
+            },
+            {
+                "text": "1.90.2",
+                "label": "VERSION",
+                "start": 30,
+                "end": 36
+            }
+        ]
+    },
+    {
+        "text": "В версии 15.4 программы Python обнаружен сбой.",
+        "entities": [
+            {
+                "text": "Python",
+                "label": "PRODUCT",
+                "start": 24,
+                "end": 30
+            },
+            {
+                "text": "15.4",
+                "label": "VERSION",
+                "start": 9,
+                "end": 13
+            }
+        ]
+    },
+    {
+        "text": "В Windows 15.4 наблюдается неожиданное завершение работы.",
+        "entities": [
+            {
+                "text": "Windows",
+                "label": "PRODUCT",
+                "start": 2,
+                "end": 9
+            },
+            {
+                "text": "15.4",
+                "label": "VERSION",
+                "start": 10,
+                "end": 14
+            }
+        ]
+    },
+    {
+        "text": "При запуске Microsoft Office 120.0.6099.110 появляется сообщение об ошибке.",
+        "entities": [
+            {
+                "text": "Microsoft Office",
+                "label": "PRODUCT",
+                "start": 12,
+                "end": 28
+            },
+            {
+                "text": "120.0.6099.110",
+                "label": "VERSION",
+                "start": 29,
+                "end": 43
+            }
+        ]
+    },
+    {
+        "text": "После обновления Google Chrome до 16.0.17425.20176 перестали работать некоторые функции.",
+        "entities": [
+            {
+                "text": "Google Chrome",
+                "label": "PRODUCT",
+                "start": 17,
+                "end": 30
+            },
+            {
+                "text": "16.0.17425.20176",
+                "label": "VERSION",
+                "start": 34,
+                "end": 50
+            }
+        ]
+    },
+    {
+        "text": "В версии 1.85.0 программы 7-Zip обнаружен сбой.",
+        "entities": [
+            {
+                "text": "7-Zip",
+                "label": "PRODUCT",
+                "start": 26,
+                "end": 31
+            },
+            {
+                "text": "1.85.0",
+                "label": "VERSION",
+                "start": 9,
+                "end": 15
+            }
+        ]
+    },
+    {
+        "text": "Программа Microsoft Excel версии 2.4.0 зависает при запуске.",
+        "entities": [
+            {
+                "text": "Microsoft Excel",
+                "label": "PRODUCT",
+                "start": 10,
+                "end": 25
+            },
+            {
+                "text": "2.4.0",
+                "label": "VERSION",
+                "start": 33,
+                "end": 38
+            }
+        ]
+    },
+    {
+        "text": "Требуется проверить ошибку в Mozilla Firefox версии 115.0.",
+        "entities": [
+            {
+                "text": "Mozilla Firefox",
+                "label": "PRODUCT",
+                "start": 29,
+                "end": 44
+            },
+            {
+                "text": "115.0",
+                "label": "VERSION",
+                "start": 52,
+                "end": 57
+            }
+        ]
+    },
+    {
+        "text": "При работе с Microsoft Excel 16.0.14332 регулярно возникают ошибки.",
+        "entities": [
+            {
+                "text": "Microsoft Excel",
+                "label": "PRODUCT",
+                "start": 13,
+                "end": 28
+            },
+            {
+                "text": "16.0.14332",
+                "label": "VERSION",
+                "start": 29,
+                "end": 39
+            }
+        ]
+    },
+    {
+        "text": "Программа Microsoft Excel версии 122.0 зависает при запуске.",
+        "entities": [
+            {
+                "text": "Microsoft Excel",
+                "label": "PRODUCT",
+                "start": 10,
+                "end": 25
+            },
+            {
+                "text": "122.0",
+                "label": "VERSION",
+                "start": 33,
+                "end": 38
+            }
+        ]
+    },
+    {
+        "text": "Пользователь жалуется на нестабильную работу 7-Zip 120.0.6099.110.",
+        "entities": [
+            {
+                "text": "7-Zip",
+                "label": "PRODUCT",
+                "start": 45,
+                "end": 50
+            },
+            {
+                "text": "120.0.6099.110",
+                "label": "VERSION",
+                "start": 51,
+                "end": 65
+            }
+        ]
+    },
+    {
+        "text": "После запуска Microsoft Office 2.4.0 пользователь столкнулся с неисправностью.",
+        "entities": [
+            {
+                "text": "Microsoft Office",
+                "label": "PRODUCT",
+                "start": 14,
+                "end": 30
+            },
+            {
+                "text": "2.4.0",
+                "label": "VERSION",
+                "start": 31,
+                "end": 36
+            }
+        ]
+    },
+    {
+        "text": "В процессе работы PostgreSQL версии 1.85.0 произошёл сбой.",
+        "entities": [
+            {
+                "text": "PostgreSQL",
+                "label": "PRODUCT",
+                "start": 18,
+                "end": 28
+            },
+            {
+                "text": "1.85.0",
+                "label": "VERSION",
+                "start": 36,
+                "end": 42
+            }
+        ]
+    },
+    {
+        "text": "Необходимо устранить неполадку в Visual Studio Code 115.0.",
+        "entities": [
+            {
+                "text": "Visual Studio Code",
+                "label": "PRODUCT",
+                "start": 33,
+                "end": 51
+            },
+            {
+                "text": "115.0",
+                "label": "VERSION",
+                "start": 52,
+                "end": 57
+            }
+        ]
+    },
+    {
+        "text": "После установки версии 1.90.2 программа Opera работает медленно.",
+        "entities": [
+            {
+                "text": "Opera",
+                "label": "PRODUCT",
+                "start": 40,
+                "end": 45
+            },
+            {
+                "text": "1.90.2",
+                "label": "VERSION",
+                "start": 23,
+                "end": 29
+            }
+        ]
+    },
+    {
+        "text": "После обновления Adobe Photoshop до 3.12.1 перестали работать некоторые функции.",
+        "entities": [
+            {
+                "text": "Adobe Photoshop",
+                "label": "PRODUCT",
+                "start": 17,
+                "end": 32
+            },
+            {
+                "text": "3.12.1",
+                "label": "VERSION",
+                "start": 36,
+                "end": 42
+            }
+        ]
+    },
+    {
+        "text": "Пользователь жалуется на нестабильную работу Microsoft Word 15.4.",
+        "entities": [
+            {
+                "text": "Microsoft Word",
+                "label": "PRODUCT",
+                "start": 45,
+                "end": 59
+            },
+            {
+                "text": "15.4",
+                "label": "VERSION",
+                "start": 60,
+                "end": 64
+            }
+        ]
+    },
+    {
+        "text": "При запуске Mozilla Firefox 16.0.14332 появляется сообщение об ошибке.",
+        "entities": [
+            {
+                "text": "Mozilla Firefox",
+                "label": "PRODUCT",
+                "start": 12,
+                "end": 27
+            },
+            {
+                "text": "16.0.14332",
+                "label": "VERSION",
+                "start": 28,
+                "end": 38
+            }
+        ]
+    },
+    {
+        "text": "В PostgreSQL 10.0 наблюдается неожиданное завершение работы.",
+        "entities": [
+            {
+                "text": "PostgreSQL",
+                "label": "PRODUCT",
+                "start": 2,
+                "end": 12
+            },
+            {
+                "text": "10.0",
+                "label": "VERSION",
+                "start": 13,
+                "end": 17
+            }
+        ]
+    },
+    {
+        "text": "При использовании Google Chrome версии 1.85.0 возникла техническая проблема.",
+        "entities": [
+            {
+                "text": "Google Chrome",
+                "label": "PRODUCT",
+                "start": 18,
+                "end": 31
+            },
+            {
+                "text": "1.85.0",
+                "label": "VERSION",
+                "start": 39,
+                "end": 45
+            }
+        ]
+    },
+    {
+        "text": "После запуска Visual Studio Code 122.0 пользователь столкнулся с неисправностью.",
+        "entities": [
+            {
+                "text": "Visual Studio Code",
+                "label": "PRODUCT",
+                "start": 14,
+                "end": 32
+            },
+            {
+                "text": "122.0",
+                "label": "VERSION",
+                "start": 33,
+                "end": 38
+            }
+        ]
+    },
+    {
+        "text": "После установки Visual Studio Code 115.0 программа перестала запускаться.",
+        "entities": [
+            {
+                "text": "Visual Studio Code",
+                "label": "PRODUCT",
+                "start": 16,
+                "end": 34
+            },
+            {
+                "text": "115.0",
+                "label": "VERSION",
+                "start": 35,
+                "end": 40
+            }
+        ]
+    },
+    {
+        "text": "В процессе работы Microsoft Word версии 122.0 произошёл сбой.",
+        "entities": [
+            {
+                "text": "Microsoft Word",
+                "label": "PRODUCT",
+                "start": 18,
+                "end": 32
+            },
+            {
+                "text": "122.0",
+                "label": "VERSION",
+                "start": 40,
+                "end": 45
+            }
+        ]
+    },
+    {
+        "text": "В Windows 16.0.14332 наблюдается неожиданное завершение работы.",
+        "entities": [
+            {
+                "text": "Windows",
+                "label": "PRODUCT",
+                "start": 2,
+                "end": 9
+            },
+            {
+                "text": "16.0.14332",
+                "label": "VERSION",
+                "start": 10,
+                "end": 20
+            }
+        ]
+    },
+    {
+        "text": "После обновления до 16.0.17425.20176 в программе Opera возникли проблемы.",
+        "entities": [
+            {
+                "text": "Opera",
+                "label": "PRODUCT",
+                "start": 49,
+                "end": 54
+            },
+            {
+                "text": "16.0.17425.20176",
+                "label": "VERSION",
+                "start": 20,
+                "end": 36
+            }
+        ]
+    },
+    {
+        "text": "После установки Visual Studio Code 3.12.1 программа перестала запускаться.",
+        "entities": [
+            {
+                "text": "Visual Studio Code",
+                "label": "PRODUCT",
+                "start": 16,
+                "end": 34
+            },
+            {
+                "text": "3.12.1",
+                "label": "VERSION",
+                "start": 35,
+                "end": 41
+            }
+        ]
+    },
+    {
+        "text": "В Python 3.12.1 наблюдается неожиданное завершение работы.",
+        "entities": [
+            {
+                "text": "Python",
+                "label": "PRODUCT",
+                "start": 2,
+                "end": 8
+            },
+            {
+                "text": "3.12.1",
+                "label": "VERSION",
+                "start": 9,
+                "end": 15
+            }
+        ]
+    },
+    {
+        "text": "При использовании Python версии 2.4.0 возникла техническая проблема.",
+        "entities": [
+            {
+                "text": "Python",
+                "label": "PRODUCT",
+                "start": 18,
+                "end": 24
+            },
+            {
+                "text": "2.4.0",
+                "label": "VERSION",
+                "start": 32,
+                "end": 37
+            }
+        ]
+    },
+    {
+        "text": "Пользователь обнаружил ошибку после обновления Mozilla Firefox до 16.0.14332.",
+        "entities": [
+            {
+                "text": "Mozilla Firefox",
+                "label": "PRODUCT",
+                "start": 47,
+                "end": 62
+            },
+            {
+                "text": "16.0.14332",
+                "label": "VERSION",
+                "start": 66,
+                "end": 76
+            }
+        ]
+    },
+    {
+        "text": "При обновлении Microsoft Word до версии 3.12.1 произошла ошибка.",
+        "entities": [
+            {
+                "text": "Microsoft Word",
+                "label": "PRODUCT",
+                "start": 15,
+                "end": 29
+            },
+            {
+                "text": "3.12.1",
+                "label": "VERSION",
+                "start": 40,
+                "end": 46
+            }
+        ]
+    },
+    {
+        "text": "При использовании Microsoft Excel версии 16.0.17425.20176 возникла техническая проблема.",
+        "entities": [
+            {
+                "text": "Microsoft Excel",
+                "label": "PRODUCT",
+                "start": 18,
+                "end": 33
+            },
+            {
+                "text": "16.0.17425.20176",
+                "label": "VERSION",
+                "start": 41,
+                "end": 57
+            }
+        ]
+    },
+    {
+        "text": "Пользователь жалуется на нестабильную работу Google Chrome 115.0.",
+        "entities": [
+            {
+                "text": "Google Chrome",
+                "label": "PRODUCT",
+                "start": 45,
+                "end": 58
+            },
+            {
+                "text": "115.0",
+                "label": "VERSION",
+                "start": 59,
+                "end": 64
+            }
+        ]
+    },
+    {
+        "text": "Пользователь обнаружил ошибку после обновления Microsoft Excel до 122.0.",
+        "entities": [
+            {
+                "text": "Microsoft Excel",
+                "label": "PRODUCT",
+                "start": 47,
+                "end": 62
+            },
+            {
+                "text": "122.0",
+                "label": "VERSION",
+                "start": 66,
+                "end": 71
+            }
+        ]
+    },
+    {
+        "text": "В процессе работы PostgreSQL версии 10.0 произошёл сбой.",
+        "entities": [
+            {
+                "text": "PostgreSQL",
+                "label": "PRODUCT",
+                "start": 18,
+                "end": 28
+            },
+            {
+                "text": "10.0",
+                "label": "VERSION",
+                "start": 36,
+                "end": 40
+            }
+        ]
+    },
+    {
+        "text": "Необходимо устранить неполадку в Microsoft Office 3.12.1.",
+        "entities": [
+            {
+                "text": "Microsoft Office",
+                "label": "PRODUCT",
+                "start": 33,
+                "end": 49
+            },
+            {
+                "text": "3.12.1",
+                "label": "VERSION",
+                "start": 50,
+                "end": 56
+            }
+        ]
+    },
+    {
+        "text": "Программа Mozilla Firefox версии 115.0 зависает при запуске.",
+        "entities": [
+            {
+                "text": "Mozilla Firefox",
+                "label": "PRODUCT",
+                "start": 10,
+                "end": 25
+            },
+            {
+                "text": "115.0",
+                "label": "VERSION",
+                "start": 33,
+                "end": 38
+            }
+        ]
+    },
+    {
+        "text": "После обновления до 115.0 в программе Python возникли проблемы.",
+        "entities": [
+            {
+                "text": "Python",
+                "label": "PRODUCT",
+                "start": 38,
+                "end": 44
+            },
+            {
+                "text": "115.0",
+                "label": "VERSION",
+                "start": 20,
+                "end": 25
+            }
+        ]
+    },
+    {
+        "text": "При запуске Microsoft Word 10.0 появляется сообщение об ошибке.",
+        "entities": [
+            {
+                "text": "Microsoft Word",
+                "label": "PRODUCT",
+                "start": 12,
+                "end": 26
+            },
+            {
+                "text": "10.0",
+                "label": "VERSION",
+                "start": 27,
+                "end": 31
+            }
+        ]
+    },
+    {
+        "text": "В версии 122.0 программы Adobe Photoshop обнаружен сбой.",
+        "entities": [
+            {
+                "text": "Adobe Photoshop",
+                "label": "PRODUCT",
+                "start": 25,
+                "end": 40
+            },
+            {
+                "text": "122.0",
+                "label": "VERSION",
+                "start": 9,
+                "end": 14
+            }
+        ]
+    },
+    {
+        "text": "После установки Opera 1.85.0 программа перестала запускаться.",
+        "entities": [
+            {
+                "text": "Opera",
+                "label": "PRODUCT",
+                "start": 16,
+                "end": 21
+            },
+            {
+                "text": "1.85.0",
+                "label": "VERSION",
+                "start": 22,
+                "end": 28
+            }
+        ]
+    },
+    {
+        "text": "При запуске 7-Zip 1.90.2 появляется сообщение об ошибке.",
+        "entities": [
+            {
+                "text": "7-Zip",
+                "label": "PRODUCT",
+                "start": 12,
+                "end": 17
+            },
+            {
+                "text": "1.90.2",
+                "label": "VERSION",
+                "start": 18,
+                "end": 24
+            }
+        ]
+    },
+    {
+        "text": "Пользователь обнаружил ошибку после обновления Adobe Photoshop до 16.0.17425.20176.",
+        "entities": [
+            {
+                "text": "Adobe Photoshop",
+                "label": "PRODUCT",
+                "start": 47,
+                "end": 62
+            },
+            {
+                "text": "16.0.17425.20176",
+                "label": "VERSION",
+                "start": 66,
+                "end": 82
+            }
+        ]
+    },
+    {
+        "text": "При использовании Adobe Photoshop версии 11.0 возникла техническая проблема.",
+        "entities": [
+            {
+                "text": "Adobe Photoshop",
+                "label": "PRODUCT",
+                "start": 18,
+                "end": 33
+            },
+            {
+                "text": "11.0",
+                "label": "VERSION",
+                "start": 41,
+                "end": 45
+            }
+        ]
+    },
+    {
+        "text": "При запуске Microsoft Office 11.0 появляется сообщение об ошибке.",
+        "entities": [
+            {
+                "text": "Microsoft Office",
+                "label": "PRODUCT",
+                "start": 12,
+                "end": 28
+            },
+            {
+                "text": "11.0",
+                "label": "VERSION",
+                "start": 29,
+                "end": 33
+            }
+        ]
+    },
+    {
+        "text": "Пользователь обнаружил ошибку после обновления Microsoft Excel до 11.0.",
+        "entities": [
+            {
+                "text": "Microsoft Excel",
+                "label": "PRODUCT",
+                "start": 47,
+                "end": 62
+            },
+            {
+                "text": "11.0",
+                "label": "VERSION",
+                "start": 66,
+                "end": 70
+            }
+        ]
+    },
+    {
+        "text": "В работе Microsoft Excel версии 16.0.14332 обнаружена неисправность.",
+        "entities": [
+            {
+                "text": "Microsoft Excel",
+                "label": "PRODUCT",
+                "start": 9,
+                "end": 24
+            },
+            {
+                "text": "16.0.14332",
+                "label": "VERSION",
+                "start": 32,
+                "end": 42
+            }
+        ]
+    },
+    {
+        "text": "В работе Python версии 120.0.6099.110 обнаружена неисправность.",
+        "entities": [
+            {
+                "text": "Python",
+                "label": "PRODUCT",
+                "start": 9,
+                "end": 15
+            },
+            {
+                "text": "120.0.6099.110",
+                "label": "VERSION",
+                "start": 23,
+                "end": 37
+            }
+        ]
+    },
+    {
+        "text": "После обновления Mozilla Firefox до версии 115.0 возникла ошибка.",
+        "entities": [
+            {
+                "text": "Mozilla Firefox",
+                "label": "PRODUCT",
+                "start": 17,
+                "end": 32
+            },
+            {
+                "text": "115.0",
+                "label": "VERSION",
+                "start": 43,
+                "end": 48
+            }
+        ]
+    },
+    {
+        "text": "После перехода на Microsoft Word 2.4.0 появилась проблема с загрузкой.",
+        "entities": [
+            {
+                "text": "Microsoft Word",
+                "label": "PRODUCT",
+                "start": 18,
+                "end": 32
+            },
+            {
+                "text": "2.4.0",
+                "label": "VERSION",
+                "start": 33,
+                "end": 38
+            }
+        ]
+    },
+    {
+        "text": "Не удаётся корректно использовать Visual Studio Code версии 122.0.",
+        "entities": [
+            {
+                "text": "Visual Studio Code",
+                "label": "PRODUCT",
+                "start": 34,
+                "end": 52
+            },
+            {
+                "text": "122.0",
+                "label": "VERSION",
+                "start": 60,
+                "end": 65
+            }
+        ]
+    },
+    {
+        "text": "В работе Mozilla Firefox версии 11.0 обнаружена неисправность.",
+        "entities": [
+            {
+                "text": "Mozilla Firefox",
+                "label": "PRODUCT",
+                "start": 9,
+                "end": 24
+            },
+            {
+                "text": "11.0",
+                "label": "VERSION",
+                "start": 32,
+                "end": 36
+            }
+        ]
+    },
+    {
+        "text": "В работе Mozilla Firefox версии 120.0.6099.110 обнаружена неисправность.",
+        "entities": [
+            {
+                "text": "Mozilla Firefox",
+                "label": "PRODUCT",
+                "start": 9,
+                "end": 24
+            },
+            {
+                "text": "120.0.6099.110",
+                "label": "VERSION",
+                "start": 32,
+                "end": 46
+            }
+        ]
+    },
+    {
+        "text": "В версии 120.0.6099.110 программы PostgreSQL обнаружен сбой.",
+        "entities": [
+            {
+                "text": "PostgreSQL",
+                "label": "PRODUCT",
+                "start": 34,
+                "end": 44
+            },
+            {
+                "text": "120.0.6099.110",
+                "label": "VERSION",
+                "start": 9,
+                "end": 23
+            }
+        ]
+    },
+    {
+        "text": "Пользователь сообщает о сбое в Microsoft Office версии 122.0.",
+        "entities": [
+            {
+                "text": "Microsoft Office",
+                "label": "PRODUCT",
+                "start": 31,
+                "end": 47
+            },
+            {
+                "text": "122.0",
+                "label": "VERSION",
+                "start": 55,
+                "end": 60
+            }
+        ]
+    },
+    {
+        "text": "При использовании PostgreSQL версии 16.0.17425.20176 возникла техническая проблема.",
+        "entities": [
+            {
+                "text": "PostgreSQL",
+                "label": "PRODUCT",
+                "start": 18,
+                "end": 28
+            },
+            {
+                "text": "16.0.17425.20176",
+                "label": "VERSION",
+                "start": 36,
+                "end": 52
+            }
+        ]
+    },
+    {
+        "text": "При обновлении Google Chrome до версии 115.0 произошла ошибка.",
+        "entities": [
+            {
+                "text": "Google Chrome",
+                "label": "PRODUCT",
+                "start": 15,
+                "end": 28
+            },
+            {
+                "text": "115.0",
+                "label": "VERSION",
+                "start": 39,
+                "end": 44
+            }
+        ]
+    },
+    {
+        "text": "После запуска PostgreSQL 16.0.14332 пользователь столкнулся с неисправностью.",
+        "entities": [
+            {
+                "text": "PostgreSQL",
+                "label": "PRODUCT",
+                "start": 14,
+                "end": 24
+            },
+            {
+                "text": "16.0.14332",
+                "label": "VERSION",
+                "start": 25,
+                "end": 35
+            }
+        ]
+    },
+    {
+        "text": "После установки Opera 11.0 программа перестала запускаться.",
+        "entities": [
+            {
+                "text": "Opera",
+                "label": "PRODUCT",
+                "start": 16,
+                "end": 21
+            },
+            {
+                "text": "11.0",
+                "label": "VERSION",
+                "start": 22,
+                "end": 26
+            }
+        ]
+    },
+    {
+        "text": "После установки версии 11.0 программа 7-Zip работает медленно.",
+        "entities": [
+            {
+                "text": "7-Zip",
+                "label": "PRODUCT",
+                "start": 38,
+                "end": 43
+            },
+            {
+                "text": "11.0",
+                "label": "VERSION",
+                "start": 23,
+                "end": 27
+            }
+        ]
+    },
+    {
+        "text": "Необходимо устранить неполадку в Adobe Photoshop 11.0.",
+        "entities": [
+            {
+                "text": "Adobe Photoshop",
+                "label": "PRODUCT",
+                "start": 33,
+                "end": 48
+            },
+            {
+                "text": "11.0",
+                "label": "VERSION",
+                "start": 49,
+                "end": 53
+            }
+        ]
+    },
+    {
+        "text": "Пользователь обнаружил ошибку после обновления 7-Zip до 16.0.17425.20176.",
+        "entities": [
+            {
+                "text": "7-Zip",
+                "label": "PRODUCT",
+                "start": 47,
+                "end": 52
+            },
+            {
+                "text": "16.0.17425.20176",
+                "label": "VERSION",
+                "start": 56,
+                "end": 72
+            }
+        ]
+    },
+    {
+        "text": "Пользователь сообщает о сбое в PostgreSQL версии 15.4.",
+        "entities": [
+            {
+                "text": "PostgreSQL",
+                "label": "PRODUCT",
+                "start": 31,
+                "end": 41
+            },
+            {
+                "text": "15.4",
+                "label": "VERSION",
+                "start": 49,
+                "end": 53
+            }
+        ]
+    },
+    {
+        "text": "Пользователь сообщает о сбое в Mozilla Firefox версии 15.4.",
+        "entities": [
+            {
+                "text": "Mozilla Firefox",
+                "label": "PRODUCT",
+                "start": 31,
+                "end": 46
+            },
+            {
+                "text": "15.4",
+                "label": "VERSION",
+                "start": 54,
+                "end": 58
+            }
+        ]
+    },
+    {
+        "text": "При обновлении Windows до версии 16.0.17425.20176 произошла ошибка.",
+        "entities": [
+            {
+                "text": "Windows",
+                "label": "PRODUCT",
+                "start": 15,
+                "end": 22
+            },
+            {
+                "text": "16.0.17425.20176",
+                "label": "VERSION",
+                "start": 33,
+                "end": 49
+            }
+        ]
+    },
+    {
+        "text": "Пользователь обнаружил ошибку после обновления Visual Studio Code до 11.0.",
+        "entities": [
+            {
+                "text": "Visual Studio Code",
+                "label": "PRODUCT",
+                "start": 47,
+                "end": 65
+            },
+            {
+                "text": "11.0",
+                "label": "VERSION",
+                "start": 69,
+                "end": 73
+            }
+        ]
+    },
+    {
+        "text": "При работе с Python 10.0 регулярно возникают ошибки.",
+        "entities": [
+            {
+                "text": "Python",
+                "label": "PRODUCT",
+                "start": 13,
+                "end": 19
+            },
+            {
+                "text": "10.0",
+                "label": "VERSION",
+                "start": 20,
+                "end": 24
+            }
+        ]
+    },
+    {
+        "text": "В Visual Studio Code версии 1.85.0 не работает основная функция.",
+        "entities": [
+            {
+                "text": "Visual Studio Code",
+                "label": "PRODUCT",
+                "start": 2,
+                "end": 20
+            },
+            {
+                "text": "1.85.0",
+                "label": "VERSION",
+                "start": 28,
+                "end": 34
+            }
+        ]
+    },
+    {
+        "text": "После перехода на Python 16.0.14332 появилась проблема с загрузкой.",
+        "entities": [
+            {
+                "text": "Python",
+                "label": "PRODUCT",
+                "start": 18,
+                "end": 24
+            },
+            {
+                "text": "16.0.14332",
+                "label": "VERSION",
+                "start": 25,
+                "end": 35
+            }
+        ]
+    },
+    {
+        "text": "При запуске Opera 15.4 появляется сообщение об ошибке.",
+        "entities": [
+            {
+                "text": "Opera",
+                "label": "PRODUCT",
+                "start": 12,
+                "end": 17
+            },
+            {
+                "text": "15.4",
+                "label": "VERSION",
+                "start": 18,
+                "end": 22
+            }
+        ]
+    },
+    {
+        "text": "После запуска PostgreSQL 3.12.1 пользователь столкнулся с неисправностью.",
+        "entities": [
+            {
+                "text": "PostgreSQL",
+                "label": "PRODUCT",
+                "start": 14,
+                "end": 24
+            },
+            {
+                "text": "3.12.1",
+                "label": "VERSION",
+                "start": 25,
+                "end": 31
+            }
+        ]
+    },
+    {
+        "text": "После установки Opera 15.4 программа перестала запускаться.",
+        "entities": [
+            {
+                "text": "Opera",
+                "label": "PRODUCT",
+                "start": 16,
+                "end": 21
+            },
+            {
+                "text": "15.4",
+                "label": "VERSION",
+                "start": 22,
+                "end": 26
+            }
+        ]
+    },
+    {
+        "text": "Программа Microsoft Word версии 3.12.1 зависает при запуске.",
+        "entities": [
+            {
+                "text": "Microsoft Word",
+                "label": "PRODUCT",
+                "start": 10,
+                "end": 24
+            },
+            {
+                "text": "3.12.1",
+                "label": "VERSION",
+                "start": 32,
+                "end": 38
+            }
+        ]
+    },
+    {
+        "text": "После обновления до 122.0 в программе Opera возникли проблемы.",
+        "entities": [
+            {
+                "text": "Opera",
+                "label": "PRODUCT",
+                "start": 38,
+                "end": 43
+            },
+            {
+                "text": "122.0",
+                "label": "VERSION",
+                "start": 20,
+                "end": 25
+            }
+        ]
+    },
+    {
+        "text": "В работе PostgreSQL версии 1.90.2 обнаружена неисправность.",
+        "entities": [
+            {
+                "text": "PostgreSQL",
+                "label": "PRODUCT",
+                "start": 9,
+                "end": 19
+            },
+            {
+                "text": "1.90.2",
+                "label": "VERSION",
+                "start": 27,
+                "end": 33
+            }
+        ]
+    },
+    {
+        "text": "Пользователь жалуется на нестабильную работу Python 2.4.0.",
+        "entities": [
+            {
+                "text": "Python",
+                "label": "PRODUCT",
+                "start": 45,
+                "end": 51
+            },
+            {
+                "text": "2.4.0",
+                "label": "VERSION",
+                "start": 52,
+                "end": 57
+            }
+        ]
+    },
+    {
+        "text": "В 7-Zip 115.0 наблюдается неожиданное завершение работы.",
+        "entities": [
+            {
+                "text": "7-Zip",
+                "label": "PRODUCT",
+                "start": 2,
+                "end": 7
+            },
+            {
+                "text": "115.0",
+                "label": "VERSION",
+                "start": 8,
+                "end": 13
+            }
+        ]
+    },
+    {
+        "text": "После переустановки Microsoft Excel версии 1.90.2 проблема сохранилась.",
+        "entities": [
+            {
+                "text": "Microsoft Excel",
+                "label": "PRODUCT",
+                "start": 20,
+                "end": 35
+            },
+            {
+                "text": "1.90.2",
+                "label": "VERSION",
+                "start": 43,
+                "end": 49
+            }
+        ]
+    },
+    {
+        "text": "После запуска Microsoft Excel 1.85.0 пользователь столкнулся с неисправностью.",
+        "entities": [
+            {
+                "text": "Microsoft Excel",
+                "label": "PRODUCT",
+                "start": 14,
+                "end": 29
+            },
+            {
+                "text": "1.85.0",
+                "label": "VERSION",
+                "start": 30,
+                "end": 36
+            }
+        ]
+    },
+    {
+        "text": "При работе с PostgreSQL 1.85.0 регулярно возникают ошибки.",
+        "entities": [
+            {
+                "text": "PostgreSQL",
+                "label": "PRODUCT",
+                "start": 13,
+                "end": 23
+            },
+            {
+                "text": "1.85.0",
+                "label": "VERSION",
+                "start": 24,
+                "end": 30
+            }
+        ]
+    },
+    {
+        "text": "В работе Visual Studio Code версии 122.0 обнаружена неисправность.",
+        "entities": [
+            {
+                "text": "Visual Studio Code",
+                "label": "PRODUCT",
+                "start": 9,
+                "end": 27
+            },
+            {
+                "text": "122.0",
+                "label": "VERSION",
+                "start": 35,
+                "end": 40
+            }
+        ]
+    },
+    {
+        "text": "При работе с Microsoft Excel 15.4 регулярно возникают ошибки.",
+        "entities": [
+            {
+                "text": "Microsoft Excel",
+                "label": "PRODUCT",
+                "start": 13,
+                "end": 28
+            },
+            {
+                "text": "15.4",
+                "label": "VERSION",
+                "start": 29,
+                "end": 33
+            }
+        ]
+    },
+    {
+        "text": "В работе Microsoft Word версии 1.85.0 обнаружена неисправность.",
+        "entities": [
+            {
+                "text": "Microsoft Word",
+                "label": "PRODUCT",
+                "start": 9,
+                "end": 23
+            },
+            {
+                "text": "1.85.0",
+                "label": "VERSION",
+                "start": 31,
+                "end": 37
+            }
+        ]
+    },
+    {
+        "text": "Требуется проверить ошибку в Opera версии 11.0.",
+        "entities": [
+            {
+                "text": "Opera",
+                "label": "PRODUCT",
+                "start": 29,
+                "end": 34
+            },
+            {
+                "text": "11.0",
+                "label": "VERSION",
+                "start": 42,
+                "end": 46
+            }
+        ]
+    },
+    {
+        "text": "После обновления до 10.0 в программе PostgreSQL возникли проблемы.",
+        "entities": [
+            {
+                "text": "PostgreSQL",
+                "label": "PRODUCT",
+                "start": 37,
+                "end": 47
+            },
+            {
+                "text": "10.0",
+                "label": "VERSION",
+                "start": 20,
+                "end": 24
+            }
+        ]
+    },
+    {
+        "text": "В версии 120.0.6099.110 программы Google Chrome обнаружен сбой.",
+        "entities": [
+            {
+                "text": "Google Chrome",
+                "label": "PRODUCT",
+                "start": 34,
+                "end": 47
+            },
+            {
+                "text": "120.0.6099.110",
+                "label": "VERSION",
+                "start": 9,
+                "end": 23
+            }
+        ]
+    },
+    {
+        "text": "При работе с Visual Studio Code 15.4 регулярно возникают ошибки.",
+        "entities": [
+            {
+                "text": "Visual Studio Code",
+                "label": "PRODUCT",
+                "start": 13,
+                "end": 31
+            },
+            {
+                "text": "15.4",
+                "label": "VERSION",
+                "start": 32,
+                "end": 36
+            }
+        ]
+    },
+    {
+        "text": "После перехода на Microsoft Office 11.0 появилась проблема с загрузкой.",
+        "entities": [
+            {
+                "text": "Microsoft Office",
+                "label": "PRODUCT",
+                "start": 18,
+                "end": 34
+            },
+            {
+                "text": "11.0",
+                "label": "VERSION",
+                "start": 35,
+                "end": 39
+            }
+        ]
+    },
+    {
+        "text": "Пользователь не может открыть файлы через Windows 16.0.17425.20176.",
+        "entities": [
+            {
+                "text": "Windows",
+                "label": "PRODUCT",
+                "start": 42,
+                "end": 49
+            },
+            {
+                "text": "16.0.17425.20176",
+                "label": "VERSION",
+                "start": 50,
+                "end": 66
+            }
+        ]
+    },
+    {
+        "text": "Пользователь жалуется на нестабильную работу Microsoft Excel 115.0.",
+        "entities": [
+            {
+                "text": "Microsoft Excel",
+                "label": "PRODUCT",
+                "start": 45,
+                "end": 60
+            },
+            {
+                "text": "115.0",
+                "label": "VERSION",
+                "start": 61,
+                "end": 66
+            }
+        ]
+    },
+    {
+        "text": "При запуске Mozilla Firefox 2.4.0 появляется сообщение об ошибке.",
+        "entities": [
+            {
+                "text": "Mozilla Firefox",
+                "label": "PRODUCT",
+                "start": 12,
+                "end": 27
+            },
+            {
+                "text": "2.4.0",
+                "label": "VERSION",
+                "start": 28,
+                "end": 33
+            }
+        ]
+    },
+    {
+        "text": "При запуске Mozilla Firefox 1.90.2 появляется сообщение об ошибке.",
+        "entities": [
+            {
+                "text": "Mozilla Firefox",
+                "label": "PRODUCT",
+                "start": 12,
+                "end": 27
+            },
+            {
+                "text": "1.90.2",
+                "label": "VERSION",
+                "start": 28,
+                "end": 34
+            }
+        ]
+    },
+    {
+        "text": "После установки Python 1.85.0 программа перестала запускаться.",
+        "entities": [
+            {
+                "text": "Python",
+                "label": "PRODUCT",
+                "start": 16,
+                "end": 22
+            },
+            {
+                "text": "1.85.0",
+                "label": "VERSION",
+                "start": 23,
+                "end": 29
+            }
+        ]
+    },
+    {
+        "text": "В версии 122.0 программы Python обнаружен сбой.",
+        "entities": [
+            {
+                "text": "Python",
+                "label": "PRODUCT",
+                "start": 25,
+                "end": 31
+            },
+            {
+                "text": "122.0",
+                "label": "VERSION",
+                "start": 9,
+                "end": 14
+            }
+        ]
+    },
+    {
+        "text": "В Python версии 122.0 не работает основная функция.",
+        "entities": [
+            {
+                "text": "Python",
+                "label": "PRODUCT",
+                "start": 2,
+                "end": 8
+            },
+            {
+                "text": "122.0",
+                "label": "VERSION",
+                "start": 16,
+                "end": 21
+            }
+        ]
+    },
+    {
+        "text": "Требуется проверить ошибку в Microsoft Excel версии 1.90.2.",
+        "entities": [
+            {
+                "text": "Microsoft Excel",
+                "label": "PRODUCT",
+                "start": 29,
+                "end": 44
+            },
+            {
+                "text": "1.90.2",
+                "label": "VERSION",
+                "start": 52,
+                "end": 58
+            }
+        ]
+    },
+    {
+        "text": "При обновлении Microsoft Office до версии 115.0 произошла ошибка.",
+        "entities": [
+            {
+                "text": "Microsoft Office",
+                "label": "PRODUCT",
+                "start": 15,
+                "end": 31
+            },
+            {
+                "text": "115.0",
+                "label": "VERSION",
+                "start": 42,
+                "end": 47
+            }
+        ]
+    },
+    {
+        "text": "Пользователь обнаружил ошибку после обновления Mozilla Firefox до 120.0.6099.110.",
+        "entities": [
+            {
+                "text": "Mozilla Firefox",
+                "label": "PRODUCT",
+                "start": 47,
+                "end": 62
+            },
+            {
+                "text": "120.0.6099.110",
+                "label": "VERSION",
+                "start": 66,
+                "end": 80
+            }
+        ]
+    },
+    {
+        "text": "Необходимо устранить неполадку в PostgreSQL 11.0.",
+        "entities": [
+            {
+                "text": "PostgreSQL",
+                "label": "PRODUCT",
+                "start": 33,
+                "end": 43
+            },
+            {
+                "text": "11.0",
+                "label": "VERSION",
+                "start": 44,
+                "end": 48
+            }
+        ]
+    }
+]
