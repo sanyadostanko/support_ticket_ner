@@ -20,10 +20,12 @@ def extract_mentions(text):
     found_versions = []
 
     # Ищем названия программ
+   # Ищем названия программ
     for product in PRODUCTS:
-        if re.search(re.escape(product), text, re.IGNORECASE):
-            found_products.append(product)
+        pattern = rf"(?<!\w){re.escape(product)}(?!\w)"
 
+        if re.search(pattern, text, re.IGNORECASE):
+            found_products.append(product)
     # Ищем номера версий, например 16.0.14332 или 3.12.1
     version_pattern = r"\b\d+(?:\.\d+){1,3}\b"
     found_versions = re.findall(version_pattern, text)
