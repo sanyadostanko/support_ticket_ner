@@ -13,3 +13,7 @@ __pycache__/
 
 # Файлы редактора
 .vscode/
+
+# Обученная модель RuBERT
+models/rubert_ner_model/
+models/*.zip
