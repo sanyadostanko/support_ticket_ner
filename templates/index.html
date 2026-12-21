@@ -1,0 +1,203 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Извлечение сущностей из тикетов</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f3f4f6;
+            margin: 0;
+            padding: 40px 20px;
+            color: #222;
+        }
+
+        .container {
+            max-width: 750px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        .description {
+            text-align: center;
+            color: #666;
+            margin-bottom: 30px;
+        }
+
+        textarea {
+            width: 100%;
+            height: 140px;
+            padding: 12px;
+            box-sizing: border-box;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            font-size: 16px;
+            resize: vertical;
+        }
+
+        button {
+            width: 100%;
+            margin-top: 15px;
+            padding: 14px;
+            background: #2563eb;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #1d4ed8;
+        }
+
+        button:disabled {
+            background: #999;
+            cursor: wait;
+        }
+
+        .results {
+            margin-top: 25px;
+            display: none;
+        }
+
+        .result-block {
+            background: #f3f4f6;
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 12px;
+        }
+
+        .result-block h3 {
+            margin-top: 0;
+        }
+
+        .error {
+            color: #dc2626;
+            margin-top: 15px;
+        }
+
+        .tag {
+            display: inline-block;
+            background: #dbeafe;
+            color: #1e40af;
+            padding: 7px 12px;
+            border-radius: 6px;
+            margin: 4px;
+        }
+
+        .empty {
+            color: #777;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Извлечение сущностей из тикетов</h1>
+
+        <p class="description">
+            Система автоматически определяет названия программ
+            и версии программного обеспечения.
+        </p>
+
+        <textarea id="ticketText"
+            placeholder="Введите текст обращения..."></textarea>
+
+        <button id="extractButton" onclick="extractEntities()">
+            Извлечь сущности
+        </button>
+
+        <p id="error" class="error"></p>
+
+        <div id="results" class="results">
+            <h2>Результаты обработки</h2>
+
+            <div class="result-block">
+                <h3>Продукты</h3>
+                <div id="products"></div>
+            </div>
+
+            <div class="result-block">
+                <h3>Версии</h3>
+                <div id="versions"></div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        async function extractEntities() {
+            const text = document.getElementById("ticketText").value.trim();
+            const button = document.getElementById("extractButton");
+            const error = document.getElementById("error");
+            const results = document.getElementById("results");
+
+            error.textContent = "";
+            results.style.display = "none";
+
+            if (!text) {
+                error.textContent = "Введите текст обращения.";
+                return;
+            }
+
+            button.disabled = true;
+            button.textContent = "Обработка...";
+
+            try {
+                const response = await fetch("/extract", {
+                    method: "POST",
+                    headers: {
+                        "Content-Type": "application/json"
+                    },
+                    body: JSON.stringify({ text: text })
+                });
+
+                if (!response.ok) {
+                    throw new Error("Не удалось обработать обращение.");
+                }
+
+                const data = await response.json();
+
+                showResults("products", data.products);
+                showResults("versions", data.versions);
+
+                results.style.display = "block";
+
+            } catch (err) {
+                error.textContent = "Ошибка: " + err.message;
+            } finally {
+                button.disabled = false;
+                button.textContent = "Извлечь сущности";
+            }
+        }
+
+        function showResults(elementId, items) {
+            const element = document.getElementById(elementId);
+            element.innerHTML = "";
+
+            if (items.length === 0) {
+                element.innerHTML = '<span class="empty">Ничего не найдено</span>';
+                return;
+            }
+
+            items.forEach(item => {
+                const tag = document.createElement("span");
+                tag.className = "tag";
+                tag.textContent = item;
+                element.appendChild(tag);
+            });
+        }
+    </script>
+</body>
+</html>

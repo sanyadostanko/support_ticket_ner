@@ -3,13 +3,18 @@ import re
 
 # Список программ, которые умеет находить система
 PRODUCTS = [
-    "Microsoft Office",
-    "Windows",
+    "7-Zip",
+    "Adobe Photoshop",
     "Google Chrome",
+    "Microsoft Excel",
+    "Microsoft Office",
+    "Microsoft Word",
     "Mozilla Firefox",
-    "Visual Studio Code",
+    "Opera",
     "PostgreSQL",
     "Python",
+    "Visual Studio Code",
+    "Windows",
 ]
 
 
