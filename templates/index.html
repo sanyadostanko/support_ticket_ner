@@ -4,6 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#eaf4ff">
     <title>SupportDesk — Техническая поддержка</title>
 
     <style>
@@ -13,165 +14,397 @@
             padding: 0;
         }
 
-        body {
-            font-family: Arial, sans-serif;
-            background: #f5f7fb;
-            color: #172033;
-            min-height: 100vh;
+        :root {
+            --blue: #3985d6;
+            --dark-blue: #245b9b;
+            --text: #233b57;
+            --muted: #7890a9;
         }
 
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            color: var(--text);
+            min-height: 100vh;
+            overflow-x: hidden;
+            background:
+                radial-gradient(ellipse at 10% 15%, #d9edff 0, transparent 35%),
+                radial-gradient(ellipse at 90% 45%, #dcecff 0, transparent 35%),
+                linear-gradient(145deg, #f5faff, #eaf4ff 55%, #f8fbff);
+        }
+
+        /* Снежинки */
+
+        #snow {
+            position: fixed;
+            inset: 0;
+            overflow: hidden;
+            pointer-events: none;
+            z-index: 5;
+        }
+
+        .snowflake {
+            position: absolute;
+            top: -35px;
+            color: #75b9ed;
+            opacity: 0.8;
+            text-shadow: 0 0 8px #8ccaff, 0 0 15px #b9e0ff;
+            animation: snowfall linear infinite;
+            pointer-events: none;
+
+            /* Новые свойства */
+            transition: translate 0.25s ease-out;
+            translate: var(--push-x, 0px) var(--push-y, 0px);
+        }
+
+        @keyframes snowfall {
+            0% {
+                transform: translate3d(0, -30px, 0) rotate(0deg);
+            }
+            50% {
+                transform: translate3d(35px, 50vh, 0) rotate(180deg);
+            }
+            100% {
+                transform: translate3d(-25px, 110vh, 0) rotate(360deg);
+            }
+        }
+
+        /* Шапка */
+
         header {
-            height: 76px;
-            background: white;
-            border-bottom: 1px solid #e8edf5;
+            height: 78px;
             display: flex;
             align-items: center;
             justify-content: space-between;
             padding: 0 8%;
+            background: rgba(255, 255, 255, 0.72);
+            backdrop-filter: blur(16px);
+            border-bottom: 1px solid rgba(255,255,255,0.9);
+            position: relative;
+            z-index: 6;
         }
 
         .logo {
+            display: flex;
+            align-items: center;
+            gap: 11px;
             font-size: 23px;
-            font-weight: bold;
-            color: #2457d6;
+            font-weight: 800;
+            letter-spacing: -0.8px;
+        }
+
+        .logo-icon {
+            width: 42px;
+            height: 42px;
+            border-radius: 14px;
+            display: grid;
+            place-items: center;
+            background: linear-gradient(145deg, #62b6f5, #3479cf);
+            color: white;
+            font-size: 23px;
+            box-shadow: 0 5px 15px #6caeea66;
         }
 
         .logo span {
-            color: #172033;
+            color: var(--blue);
         }
 
         .header-label {
-            color: #68758a;
-            font-size: 14px;
+            display: flex;
+            align-items: center;
+            gap: 9px;
+            color: #7189a2;
+            font-size: 13px;
+        }
+
+        .online-dot {
+            width: 9px;
+            height: 9px;
+            border-radius: 50%;
+            background: #43c98a;
+            box-shadow: 0 0 0 4px #43c98a22;
+        }
+
+        /* Главный экран */
+
+        main {
+            position: relative;
+            z-index: 2;
         }
 
         .hero {
-            max-width: 1050px;
-            margin: 65px auto 35px;
+            max-width: 900px;
+            margin: 75px auto 0;
             padding: 0 25px;
             text-align: center;
+            position: relative;
         }
 
         .hero-label {
-            display: inline-block;
-            padding: 8px 15px;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 9px 17px;
+            border: 1px solid #d3e8fb;
             border-radius: 30px;
-            background: #e9efff;
-            color: #2457d6;
-            font-size: 13px;
-            font-weight: bold;
-            margin-bottom: 22px;
+            background: rgba(255,255,255,0.72);
+            color: #3985d6;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            box-shadow: 0 5px 20px #75b7ed15;
+            margin-bottom: 25px;
         }
 
         h1 {
-            font-size: 38px;
-            line-height: 1.25;
-            margin-bottom: 17px;
+            font-size: clamp(32px, 5vw, 51px);
+            line-height: 1.2;
+            letter-spacing: -1.7px;
+            margin-bottom: 19px;
+            color: #244668;
+        }
+
+        h1 span {
+            background: linear-gradient(90deg, #3985d6, #6bb7e9);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
         }
 
         .hero p {
-            color: #718096;
-            font-size: 16px;
-            line-height: 1.7;
             max-width: 620px;
             margin: auto;
+            color: var(--muted);
+            font-size: 16px;
+            line-height: 1.8;
         }
+
+        /* Декоративные фигурки */
+
+        .decoration {
+            position: absolute;
+            font-size: 42px;
+            opacity: 0.8;
+            pointer-events: none;
+            animation: float 4s ease-in-out infinite;
+        }
+
+        .decoration.one {
+            top: 25px;
+            left: 5%;
+        }
+
+        .decoration.two {
+            top: 95px;
+            right: 5%;
+            animation-delay: -2s;
+        }
+
+        .decoration.three {
+            bottom: -35px;
+            left: 2%;
+            font-size: 28px;
+            animation-delay: -1s;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0) rotate(-5deg); }
+            50% { transform: translateY(-13px) rotate(7deg); }
+        }
+
+        /* Форма */
 
         .form-card {
             width: calc(100% - 40px);
-            max-width: 720px;
-            margin: 40px auto 70px;
-            background: white;
+            max-width: 710px;
+            margin: 65px auto 55px;
             padding: 38px;
-            border-radius: 18px;
-            box-shadow: 0 8px 35px rgba(25, 45, 90, 0.07);
+            border-radius: 25px;
+            background: rgba(255,255,255,0.86);
+            backdrop-filter: blur(15px);
+            border: 1px solid white;
+            box-shadow:
+                0 20px 60px rgba(65, 120, 175, 0.12),
+                0 4px 15px rgba(65, 120, 175, 0.05);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .form-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 25px 65px rgba(65, 120, 175, 0.17);
+        }
+
+        .card-heading {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 12px;
+        }
+
+        .card-icon {
+            width: 49px;
+            height: 49px;
+            flex-shrink: 0;
+            display: grid;
+            place-items: center;
+            background: #e8f4ff;
+            border-radius: 15px;
+            font-size: 24px;
         }
 
         .form-card h2 {
             font-size: 22px;
-            margin-bottom: 10px;
+            color: #294d70;
         }
 
         .form-description {
-            color: #7b8798;
+            color: #8296ac;
             font-size: 14px;
-            margin-bottom: 28px;
-            line-height: 1.5;
+            line-height: 1.6;
+            margin-bottom: 30px;
         }
 
         label {
             display: block;
             font-size: 14px;
-            font-weight: bold;
-            margin-bottom: 10px;
+            font-weight: 700;
+            margin-bottom: 12px;
+            color: #3c5875;
         }
 
         textarea {
             width: 100%;
             min-height: 175px;
-            padding: 16px;
-            border: 1px solid #dce3ee;
-            border-radius: 10px;
+            padding: 17px;
+            border: 1.5px solid #dceaf6;
+            border-radius: 15px;
             resize: vertical;
             font-family: inherit;
             font-size: 15px;
-            line-height: 1.6;
+            line-height: 1.7;
+            color: var(--text);
+            background: #fafdff;
             outline: none;
-            transition: border 0.2s;
+            transition: border 0.25s, box-shadow 0.25s;
         }
 
         textarea:focus {
-            border-color: #3568e8;
+            border-color: #64a9e7;
+            box-shadow: 0 0 0 4px #64a9e71c;
+            background: white;
         }
 
         textarea::placeholder {
-            color: #a0aaba;
+            color: #a8bacb;
+        }
+
+        .input-bottom {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            margin-top: 10px;
+            font-size: 12px;
+            color: #91a3b6;
         }
 
         .hint {
-            font-size: 12px;
-            color: #8994a5;
-            margin-top: 9px;
+            display: flex;
+            align-items: center;
+            gap: 7px;
         }
+
+        /* Кнопка */
 
         button {
             width: 100%;
-            margin-top: 25px;
-            padding: 16px;
+            margin-top: 26px;
+            padding: 17px;
             border: none;
-            border-radius: 10px;
-            background: #285bd7;
+            border-radius: 13px;
+            background: linear-gradient(110deg, #3985d6, #55a5e5);
             color: white;
             font-size: 15px;
-            font-weight: bold;
+            font-weight: 700;
             cursor: pointer;
-            transition: background 0.2s;
+            box-shadow: 0 8px 20px #3985d633;
+            transition: transform 0.25s, box-shadow 0.25s, opacity 0.25s;
         }
 
-        button:hover {
-            background: #1948bd;
+        button:hover:not(:disabled) {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 25px #3985d644;
+        }
+
+        button:active:not(:disabled) {
+            transform: scale(0.985);
         }
 
         button:disabled {
-            background: #94a6d1;
+            opacity: 0.65;
             cursor: wait;
+            box-shadow: none;
         }
 
         .error {
             display: none;
-            color: #dc3545;
-            background: #fff0f0;
-            padding: 12px;
-            border-radius: 8px;
-            margin-top: 15px;
+            color: #c83f54;
+            background: #fff0f2;
+            border: 1px solid #ffd5dc;
+            padding: 13px;
+            border-radius: 11px;
+            margin-top: 16px;
             font-size: 14px;
         }
 
+        /* Преимущества */
+
+        .features {
+            max-width: 710px;
+            margin: 0 auto 70px;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+        }
+
+        .feature {
+            padding: 20px 12px;
+            text-align: center;
+            background: rgba(255,255,255,0.65);
+            border: 1px solid #ffffff;
+            border-radius: 17px;
+            transition: transform 0.25s;
+        }
+
+        .feature:hover {
+            transform: translateY(-5px);
+        }
+
+        .feature-icon {
+            font-size: 25px;
+            margin-bottom: 10px;
+        }
+
+        .feature h3 {
+            font-size: 13px;
+            color: #456583;
+            margin-bottom: 5px;
+        }
+
+        .feature p {
+            color: #91a4b8;
+            font-size: 11px;
+            line-height: 1.5;
+        }
+
+        /* Подвал */
+
         footer {
             text-align: center;
-            padding: 25px;
-            color: #8a95a6;
-            font-size: 13px;
+            padding: 27px 15px;
+            color: #91a4b8;
+            font-size: 12px;
+            border-top: 1px solid #ffffff;
+            background: rgba(255,255,255,0.4);
         }
 
         /* Окно успешной отправки */
@@ -180,53 +413,62 @@
             display: none;
             position: fixed;
             inset: 0;
-            background: rgba(18, 30, 55, 0.55);
+            background: rgba(28, 53, 82, 0.48);
+            backdrop-filter: blur(7px);
             justify-content: center;
             align-items: center;
             padding: 20px;
-            z-index: 10;
+            z-index: 20;
         }
 
         .modal-content {
             background: white;
             width: 100%;
-            max-width: 430px;
-            padding: 38px 30px;
-            border-radius: 18px;
+            max-width: 440px;
+            padding: 40px 30px;
+            border-radius: 25px;
             text-align: center;
-            box-shadow: 0 15px 50px rgba(0, 0, 0, 0.15);
+            box-shadow: 0 20px 70px #1d456133;
+            animation: modalIn 0.35s ease-out;
+        }
+
+        @keyframes modalIn {
+            from { opacity: 0; transform: translateY(20px) scale(0.95); }
+            to { opacity: 1; transform: translateY(0) scale(1); }
         }
 
         .success-icon {
-            width: 65px;
-            height: 65px;
-            margin: 0 auto 20px;
-            background: #e5f8ed;
-            color: #20a45b;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 32px;
+            width: 76px;
+            height: 76px;
+            margin: 0 auto 22px;
+            background: linear-gradient(145deg, #d9f8eb, #bdf0d8);
+            color: #20a56c;
+            border-radius: 25px;
+            display: grid;
+            place-items: center;
+            font-size: 37px;
+            box-shadow: 0 8px 20px #43bd8525;
         }
 
         .modal-content h2 {
+            color: #315777;
             margin-bottom: 12px;
+            font-size: 24px;
         }
 
         .modal-content p {
-            color: #718096;
+            color: #8296aa;
             font-size: 14px;
-            line-height: 1.6;
+            line-height: 1.7;
         }
 
         .ticket-number {
-            background: #f0f4ff;
-            color: #2457d6;
-            padding: 13px;
-            border-radius: 9px;
-            margin-top: 20px;
-            font-weight: bold;
+            background: #eef6ff;
+            color: #347fc7;
+            padding: 15px;
+            border-radius: 12px;
+            margin-top: 22px;
+            font-weight: 800;
         }
 
         .close-button {
@@ -235,23 +477,76 @@
 
         @media (max-width: 600px) {
             header {
-                padding: 0 20px;
+                height: 68px;
+                padding: 0 18px;
             }
 
-            .hero {
-                margin-top: 45px;
+            .logo {
+                font-size: 19px;
             }
 
-            h1 {
-                font-size: 29px;
-            }
-
-            .form-card {
-                padding: 25px 20px;
+            .logo-icon {
+                width: 37px;
+                height: 37px;
             }
 
             .header-label {
-                font-size: 12px;
+                font-size: 10px;
+            }
+
+            .hero {
+                margin-top: 55px;
+            }
+
+            .hero p {
+                font-size: 14px;
+            }
+
+            .form-card {
+                margin-top: 45px;
+                padding: 26px 20px;
+                border-radius: 20px;
+            }
+
+            .features {
+                gap: 8px;
+            }
+
+            .feature {
+                padding: 16px 7px;
+            }
+
+            .feature h3 {
+                font-size: 11px;
+            }
+
+            .feature p {
+                font-size: 10px;
+            }
+
+            .decoration {
+                font-size: 27px;
+            }
+
+            .decoration.one {
+                left: 2%;
+            }
+
+            .decoration.two {
+                right: 2%;
+            }
+
+            .input-bottom {
+                flex-direction: column;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                scroll-behavior: auto !important;
+                transition-duration: 0.01ms !important;
             }
         }
     </style>
@@ -259,65 +554,227 @@
 
 <body>
 
+<div id="snow" aria-hidden="true"></div>
+
 <header>
-    <div class="logo">Support<span>Desk</span></div>
-    <div class="header-label">Служба технической поддержки</div>
+    <div class="logo">
+        <div class="logo-icon">❄</div>
+        <div>Support<span>Desk</span></div>
+    </div>
+
+    <div class="header-label">
+        <span class="online-dot"></span>
+        Служба технической поддержки
+    </div>
 </header>
 
 <main>
     <section class="hero">
-        <div class="hero-label">● Мы готовы помочь</div>
 
-        <h1>Чем мы можем вам помочь?</h1>
+        <div class="decoration one">
+            <svg viewBox="0 0 100 100" width="65">
+                <path d="M50 8 V92 M13 29 L87 71 M13 71 L87 29"
+                    stroke="#55A5E5" stroke-width="8"
+                    stroke-linecap="round" fill="none"/>
+                <path d="M50 8 L39 20 M50 8 L61 20
+                        M50 92 L39 80 M50 92 L61 80
+                        M13 29 L29 31 M13 29 L19 44
+                        M87 71 L71 69 M87 71 L81 56
+                        M13 71 L29 69 M13 71 L19 56
+                        M87 29 L71 31 M87 29 L81 44"
+                    stroke="#55A5E5" stroke-width="7"
+                    stroke-linecap="round" fill="none"/>
+            </svg>
+        </div>
+
+        <div class="decoration two">
+            <svg viewBox="0 0 100 120" width="72">
+                <circle cx="50" cy="78" r="29" fill="#FFFFFF"
+                        stroke="#A8D5F4" stroke-width="3"/>
+                <circle cx="50" cy="35" r="22" fill="#FFFFFF"
+                        stroke="#A8D5F4" stroke-width="3"/>
+                <circle cx="43" cy="32" r="2.8" fill="#315879"/>
+                <circle cx="57" cy="32" r="2.8" fill="#315879"/>
+                <path d="M49 39 L64 43 L49 46 Z" fill="#F39B4A"/>
+                <path d="M43 50 Q50 56 57 50" stroke="#315879"
+                    stroke-width="2.5" fill="none"/>
+                <path d="M30 18 L70 18 L65 7 L35 7 Z" fill="#3985D6"/>
+                <path d="M35 7 H65" stroke="#245B9B" stroke-width="5"/>
+                <path d="M24 76 L9 62 M76 76 L91 62"
+                    stroke="#A8754D" stroke-width="5"
+                    stroke-linecap="round"/>
+                <circle cx="40" cy="66" r="3" fill="#3985D6"/>
+                <circle cx="40" cy="78" r="3" fill="#3985D6"/>
+                <circle cx="40" cy="90" r="3" fill="#3985D6"/>
+            </svg>
+        </div>
+
+        <div class="decoration three">
+            <svg viewBox="0 0 100 100" width="42">
+                <path d="M50 5 L59 39 L94 50 L59 61 L50 95
+                        L41 61 L6 50 L41 39 Z"
+                    fill="#F5C95B" stroke="#E9AC39" stroke-width="3"/>
+                <circle cx="76" cy="17" r="7" fill="#7ABBEF"/>
+                <circle cx="17" cy="77" r="6" fill="#7ABBEF"/>
+            </svg>
+        </div>
+
+        <div class="hero-label">✦ МЫ ВСЕГДА ГОТОВЫ ПОМОЧЬ ✦</div>
+
+        <h1>
+            Чем мы можем<br>
+            <span>вам помочь?</span>
+        </h1>
 
         <p>
-            Опишите возникшую проблему, и наша система зарегистрирует
+            Опишите возникшую проблему, а наша система зарегистрирует
             обращение. Специалист технической поддержки рассмотрит
             вашу заявку в ближайшее время.
         </p>
     </section>
 
     <section class="form-card">
-        <h2>Новое обращение</h2>
+
+        <div class="card-heading">
+            <div class="card-icon">
+                <svg viewBox="0 0 64 64" width="34" height="34">
+                    <path d="M10 12 Q10 7 16 7 H48 Q54 7 54 13 V39 Q54 45 48 45 H29 L16 56 V45 H16 Q10 45 10 39 Z"
+                        fill="#FFFFFF" stroke="#3985D6" stroke-width="3"
+                        stroke-linejoin="round"/>
+                    <circle cx="23" cy="26" r="3" fill="#3985D6"/>
+                    <circle cx="32" cy="26" r="3" fill="#3985D6"/>
+                    <circle cx="41" cy="26" r="3" fill="#3985D6"/>
+                </svg>
+            </div>
+            <h2>Новое обращение</h2>
+        </div>
 
         <p class="form-description">
             Расскажите подробнее о проблеме, с которой вы столкнулись.
+            Мы постараемся помочь!
         </p>
 
         <form id="ticketForm">
+
             <label for="ticketText">Описание проблемы</label>
 
             <textarea
                 id="ticketText"
                 placeholder="Например: После обновления Microsoft Office до версии 16.0 перестали сохраняться документы..."
                 required
+                maxlength="5000"
             ></textarea>
 
-            <div class="hint">
-                Укажите название программы и её версию, если они вам известны.
+            <div class="input-bottom">
+                <div class="hint">
+                    <svg viewBox="0 0 48 48" width="19" height="19">
+                        <path d="M24 5 C14 5 9 13 11 22 C12 27 17 29 18 35 H30 C31 29 36 27 37 22 C39 13 34 5 24 5Z"
+                            fill="#FFD76A" stroke="#D99A35" stroke-width="2"/>
+                        <path d="M18 36 H30 M19 40 H29 M21 44 H27"
+                            stroke="#7895B0" stroke-width="3" stroke-linecap="round"/>
+                        <path d="M24 12 V22 M19 17 H29"
+                            stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                    <span>Укажите название программы и её версию, если они известны.</span>
+                </div>
+                <div id="charCount">0 / 5000</div>
             </div>
 
-            <div id="error" class="error"></div>
+            <div id="error" class="error" role="alert"></div>
 
             <button type="submit" id="submitButton">
-                Отправить обращение →
+                Отправить обращение &nbsp; →
             </button>
+
         </form>
+    </section>
+
+    <section class="features">
+
+        <div class="feature">
+            <div class="feature-icon">
+                <!-- Молния -->
+                <svg viewBox="0 0 64 64" width="43" height="43">
+                    <path d="M35 5 L13 35 H28 L24 59 L52 25 H36 Z"
+                        fill="#FFD45C" stroke="#D89B27"
+                        stroke-width="3" stroke-linejoin="round"/>
+                    <path d="M35 5 L13 35 H28"
+                        fill="none" stroke="#FFF0B5"
+                        stroke-width="2" stroke-linejoin="round"/>
+                </svg>
+            </div>
+            <h3>Быстро</h3>
+            <p>Удобная регистрация обращений</p>
+        </div>
+
+        <div class="feature">
+            <div class="feature-icon">
+                <!-- Робот -->
+                <svg viewBox="0 0 64 64" width="43" height="43">
+                    <path d="M32 9 V16" stroke="#3985D6"
+                        stroke-width="4" stroke-linecap="round"/>
+                    <circle cx="32" cy="7" r="4" fill="#66B5EC"/>
+                    <rect x="10" y="17" width="44" height="35"
+                        rx="12" fill="#DCEEFF"
+                        stroke="#3985D6" stroke-width="3"/>
+                    <rect x="16" y="23" width="32" height="21"
+                        rx="7" fill="#FFFFFF"/>
+                    <circle cx="24" cy="32" r="4" fill="#3985D6"/>
+                    <circle cx="40" cy="32" r="4" fill="#3985D6"/>
+                    <path d="M25 39 Q32 45 39 39"
+                        stroke="#3985D6" stroke-width="2.5"
+                        fill="none" stroke-linecap="round"/>
+                    <path d="M10 28 H5 V41 H10 M54 28 H59 V41 H54"
+                        stroke="#3985D6" stroke-width="3"
+                        stroke-linecap="round" fill="none"/>
+                    <path d="M22 53 V58 M42 53 V58"
+                        stroke="#3985D6" stroke-width="4"
+                        stroke-linecap="round"/>
+                </svg>
+            </div>
+            <h3>Автоматически</h3>
+            <p>Распознавание продуктов и версий</p>
+        </div>
+
+        <div class="feature">
+            <div class="feature-icon">
+                <!-- Замок -->
+                <svg viewBox="0 0 64 64" width="43" height="43">
+                    <path d="M19 28 V19 C19 2 45 2 45 19 V28"
+                        fill="none" stroke="#3985D6"
+                        stroke-width="6" stroke-linecap="round"/>
+                    <rect x="10" y="26" width="44" height="32"
+                        rx="7" fill="#FFD76A"
+                        stroke="#D69B32" stroke-width="3"/>
+                    <circle cx="32" cy="39" r="4" fill="#9A6824"/>
+                    <path d="M32 42 V49"
+                        stroke="#9A6824" stroke-width="4"
+                        stroke-linecap="round"/>
+                    <path d="M19 30 H45"
+                        stroke="#FFF0B5" stroke-width="2"/>
+                </svg>
+            </div>
+            <h3>Надёжно</h3>
+            <p>Сохранение истории обращений</p>
+        </div>
+
     </section>
 </main>
 
 <footer>
-    SupportDesk © 2026 · Система технической поддержки
+    ❄ SupportDesk © 2026 · Система технической поддержки ❄
 </footer>
 
-<!-- Окно подтверждения -->
+<!-- Окно успешной отправки -->
 
-<div class="modal" id="successModal">
+<div class="modal" id="successModal" role="dialog"
+     aria-modal="true" aria-labelledby="successTitle">
+
     <div class="modal-content">
 
         <div class="success-icon">✓</div>
 
-        <h2>Ваш запрос принят!</h2>
+        <h2 id="successTitle">Ваш запрос принят!</h2>
 
         <p>
             Обращение успешно зарегистрировано.
@@ -329,33 +786,73 @@
             Обращение №1
         </div>
 
-        <button class="close-button" onclick="closeModal()">
-            Отлично!
+        <button class="close-button" id="closeModalButton" type="button">
+            Отлично! ✨
         </button>
 
     </div>
 </div>
 
 <script>
+    // Создание падающих снежинок
+
+    const snowContainer = document.getElementById("snow");
+    const reducedMotion = window.matchMedia(
+        "(prefers-reduced-motion: reduce)"
+    ).matches;
+
+    if (!reducedMotion) {
+        const snowSymbols = ["❄", "❅", "❆"];
+        const snowCount = window.innerWidth < 600 ? 25 : 50;
+
+        for (let i = 0; i < snowCount; i++) {
+            const snowflake = document.createElement("div");
+
+            snowflake.className = "snowflake";
+            snowflake.textContent =
+                snowSymbols[Math.floor(Math.random() * snowSymbols.length)];
+
+            snowflake.style.left = Math.random() * 100 + "%";
+            snowflake.style.fontSize = (10 + Math.random() * 15) + "px";
+            snowflake.style.animationDuration = (9 + Math.random() * 13) + "s";
+            snowflake.style.animationDelay = (-Math.random() * 20) + "s";
+
+            snowContainer.appendChild(snowflake);
+        }
+    }
+
+    // Элементы формы
+
     const form = document.getElementById("ticketForm");
     const button = document.getElementById("submitButton");
     const error = document.getElementById("error");
     const modal = document.getElementById("successModal");
+    const textArea = document.getElementById("ticketText");
+    const charCount = document.getElementById("charCount");
+
+    // Счётчик символов
+
+    textArea.addEventListener("input", function() {
+        charCount.textContent = textArea.value.length + " / 5000";
+    });
+
+    // Отправка обращения
 
     form.addEventListener("submit", async function(event) {
         event.preventDefault();
 
-        const text = document.getElementById("ticketText").value.trim();
+        const text = textArea.value.trim();
 
         error.style.display = "none";
 
         if (!text) {
             showError("Пожалуйста, опишите вашу проблему.");
+            textArea.focus();
             return;
         }
 
         button.disabled = true;
-        button.textContent = "Отправка обращения...";
+        button.textContent = "⏳ Отправка обращения...";
 
         try {
             const response = await fetch("/tickets", {
@@ -369,14 +866,19 @@
             const data = await response.json();
 
             if (!response.ok) {
-                throw new Error(data.detail || "Не удалось отправить обращение.");
+                throw new Error(
+                    data.detail || "Не удалось отправить обращение."
+                );
             }
 
             document.getElementById("ticketNumber").textContent =
                 "Обращение №" + data.ticket_id;
 
             modal.style.display = "flex";
+            document.getElementById("closeModalButton").focus();
+
             form.reset();
+            charCount.textContent = "0 / 5000";
 
         } catch (err) {
             showError(err.message);
@@ -395,11 +897,55 @@
         modal.style.display = "none";
     }
 
+    document.getElementById("closeModalButton").addEventListener(
+        "click", closeModal
+    );
+
     modal.addEventListener("click", function(event) {
         if (event.target === modal) {
             closeModal();
         }
     });
+
+    document.addEventListener("keydown", function(event) {
+        if (event.key === "Escape" && modal.style.display === "flex") {
+            closeModal();
+        }
+    });
+
+    // Снежинки разлетаются от курсора мыши
+
+    const snowflakes = document.querySelectorAll(".snowflake");
+    const repelRadius = 120;
+
+    document.addEventListener("pointermove", function(event) {
+        snowflakes.forEach(function(snowflake) {
+            const rect = snowflake.getBoundingClientRect();
+
+            const centerX = rect.left + rect.width / 2;
+            const centerY = rect.top + rect.height / 2;
+
+            const dx = centerX - event.clientX;
+            const dy = centerY - event.clientY;
+
+            const distance = Math.sqrt(dx * dx + dy * dy);
+
+            if (distance < repelRadius && distance > 0) {
+                const force = (repelRadius - distance) / repelRadius;
+                const strength = force * 75;
+
+                const pushX = (dx / distance) * strength;
+                const pushY = (dy / distance) * strength;
+
+                snowflake.style.setProperty("--push-x", pushX + "px");
+                snowflake.style.setProperty("--push-y", pushY + "px");
+            } else {
+                snowflake.style.setProperty("--push-x", "0px");
+                snowflake.style.setProperty("--push-y", "0px");
+            }
+        });
+    });
+
 </script>
 
 </body>
