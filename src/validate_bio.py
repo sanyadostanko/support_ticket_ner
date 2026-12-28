@@ -60,7 +60,8 @@ def main():
     files = [
         "data/processed/bio_train.json",
         "data/processed/bio_validation.json",
-        "data/processed/bio_test.json"
+        "data/processed/bio_test.json",
+        "data/processed/manual_bio.json"
     ]
 
     total_errors = 0

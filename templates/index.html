@@ -4,200 +4,403 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Извлечение сущностей из тикетов</title>
+    <title>SupportDesk — Техническая поддержка</title>
 
     <style>
-        body {
-            font-family: Arial, sans-serif;
-            background: #f3f4f6;
+        * {
+            box-sizing: border-box;
             margin: 0;
-            padding: 40px 20px;
-            color: #222;
+            padding: 0;
         }
 
-        .container {
-            max-width: 750px;
-            margin: 0 auto;
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f7fb;
+            color: #172033;
+            min-height: 100vh;
+        }
+
+        header {
+            height: 76px;
             background: white;
-            padding: 30px;
-            border-radius: 12px;
-            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+            border-bottom: 1px solid #e8edf5;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 8%;
+        }
+
+        .logo {
+            font-size: 23px;
+            font-weight: bold;
+            color: #2457d6;
+        }
+
+        .logo span {
+            color: #172033;
+        }
+
+        .header-label {
+            color: #68758a;
+            font-size: 14px;
+        }
+
+        .hero {
+            max-width: 1050px;
+            margin: 65px auto 35px;
+            padding: 0 25px;
+            text-align: center;
+        }
+
+        .hero-label {
+            display: inline-block;
+            padding: 8px 15px;
+            border-radius: 30px;
+            background: #e9efff;
+            color: #2457d6;
+            font-size: 13px;
+            font-weight: bold;
+            margin-bottom: 22px;
         }
 
         h1 {
-            text-align: center;
+            font-size: 38px;
+            line-height: 1.25;
+            margin-bottom: 17px;
+        }
+
+        .hero p {
+            color: #718096;
+            font-size: 16px;
+            line-height: 1.7;
+            max-width: 620px;
+            margin: auto;
+        }
+
+        .form-card {
+            width: calc(100% - 40px);
+            max-width: 720px;
+            margin: 40px auto 70px;
+            background: white;
+            padding: 38px;
+            border-radius: 18px;
+            box-shadow: 0 8px 35px rgba(25, 45, 90, 0.07);
+        }
+
+        .form-card h2 {
+            font-size: 22px;
             margin-bottom: 10px;
         }
 
-        .description {
-            text-align: center;
-            color: #666;
-            margin-bottom: 30px;
+        .form-description {
+            color: #7b8798;
+            font-size: 14px;
+            margin-bottom: 28px;
+            line-height: 1.5;
+        }
+
+        label {
+            display: block;
+            font-size: 14px;
+            font-weight: bold;
+            margin-bottom: 10px;
         }
 
         textarea {
             width: 100%;
-            height: 140px;
-            padding: 12px;
-            box-sizing: border-box;
-            border: 1px solid #ccc;
-            border-radius: 8px;
-            font-size: 16px;
+            min-height: 175px;
+            padding: 16px;
+            border: 1px solid #dce3ee;
+            border-radius: 10px;
             resize: vertical;
+            font-family: inherit;
+            font-size: 15px;
+            line-height: 1.6;
+            outline: none;
+            transition: border 0.2s;
+        }
+
+        textarea:focus {
+            border-color: #3568e8;
+        }
+
+        textarea::placeholder {
+            color: #a0aaba;
+        }
+
+        .hint {
+            font-size: 12px;
+            color: #8994a5;
+            margin-top: 9px;
         }
 
         button {
             width: 100%;
-            margin-top: 15px;
-            padding: 14px;
-            background: #2563eb;
-            color: white;
+            margin-top: 25px;
+            padding: 16px;
             border: none;
-            border-radius: 8px;
-            font-size: 16px;
+            border-radius: 10px;
+            background: #285bd7;
+            color: white;
+            font-size: 15px;
+            font-weight: bold;
             cursor: pointer;
+            transition: background 0.2s;
         }
 
         button:hover {
-            background: #1d4ed8;
+            background: #1948bd;
         }
 
         button:disabled {
-            background: #999;
+            background: #94a6d1;
             cursor: wait;
         }
 
-        .results {
-            margin-top: 25px;
-            display: none;
-        }
-
-        .result-block {
-            background: #f3f4f6;
-            padding: 15px;
-            border-radius: 8px;
-            margin-top: 12px;
-        }
-
-        .result-block h3 {
-            margin-top: 0;
-        }
-
         .error {
-            color: #dc2626;
+            display: none;
+            color: #dc3545;
+            background: #fff0f0;
+            padding: 12px;
+            border-radius: 8px;
             margin-top: 15px;
+            font-size: 14px;
         }
 
-        .tag {
-            display: inline-block;
-            background: #dbeafe;
-            color: #1e40af;
-            padding: 7px 12px;
-            border-radius: 6px;
-            margin: 4px;
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #8a95a6;
+            font-size: 13px;
         }
 
-        .empty {
-            color: #777;
+        /* Окно успешной отправки */
+
+        .modal {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(18, 30, 55, 0.55);
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            z-index: 10;
+        }
+
+        .modal-content {
+            background: white;
+            width: 100%;
+            max-width: 430px;
+            padding: 38px 30px;
+            border-radius: 18px;
+            text-align: center;
+            box-shadow: 0 15px 50px rgba(0, 0, 0, 0.15);
+        }
+
+        .success-icon {
+            width: 65px;
+            height: 65px;
+            margin: 0 auto 20px;
+            background: #e5f8ed;
+            color: #20a45b;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 32px;
+        }
+
+        .modal-content h2 {
+            margin-bottom: 12px;
+        }
+
+        .modal-content p {
+            color: #718096;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        .ticket-number {
+            background: #f0f4ff;
+            color: #2457d6;
+            padding: 13px;
+            border-radius: 9px;
+            margin-top: 20px;
+            font-weight: bold;
+        }
+
+        .close-button {
+            margin-top: 22px;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                padding: 0 20px;
+            }
+
+            .hero {
+                margin-top: 45px;
+            }
+
+            h1 {
+                font-size: 29px;
+            }
+
+            .form-card {
+                padding: 25px 20px;
+            }
+
+            .header-label {
+                font-size: 12px;
+            }
         }
     </style>
 </head>
 
 <body>
-    <div class="container">
-        <h1>Извлечение сущностей из тикетов</h1>
 
-        <p class="description">
-            Система автоматически определяет названия программ
-            и версии программного обеспечения.
+<header>
+    <div class="logo">Support<span>Desk</span></div>
+    <div class="header-label">Служба технической поддержки</div>
+</header>
+
+<main>
+    <section class="hero">
+        <div class="hero-label">● Мы готовы помочь</div>
+
+        <h1>Чем мы можем вам помочь?</h1>
+
+        <p>
+            Опишите возникшую проблему, и наша система зарегистрирует
+            обращение. Специалист технической поддержки рассмотрит
+            вашу заявку в ближайшее время.
+        </p>
+    </section>
+
+    <section class="form-card">
+        <h2>Новое обращение</h2>
+
+        <p class="form-description">
+            Расскажите подробнее о проблеме, с которой вы столкнулись.
         </p>
 
-        <textarea id="ticketText"
-            placeholder="Введите текст обращения..."></textarea>
+        <form id="ticketForm">
+            <label for="ticketText">Описание проблемы</label>
 
-        <button id="extractButton" onclick="extractEntities()">
-            Извлечь сущности
+            <textarea
+                id="ticketText"
+                placeholder="Например: После обновления Microsoft Office до версии 16.0 перестали сохраняться документы..."
+                required
+            ></textarea>
+
+            <div class="hint">
+                Укажите название программы и её версию, если они вам известны.
+            </div>
+
+            <div id="error" class="error"></div>
+
+            <button type="submit" id="submitButton">
+                Отправить обращение →
+            </button>
+        </form>
+    </section>
+</main>
+
+<footer>
+    SupportDesk © 2026 · Система технической поддержки
+</footer>
+
+<!-- Окно подтверждения -->
+
+<div class="modal" id="successModal">
+    <div class="modal-content">
+
+        <div class="success-icon">✓</div>
+
+        <h2>Ваш запрос принят!</h2>
+
+        <p>
+            Обращение успешно зарегистрировано.
+            Специалист технической поддержки рассмотрит
+            его в ближайшее время.
+        </p>
+
+        <div class="ticket-number" id="ticketNumber">
+            Обращение №1
+        </div>
+
+        <button class="close-button" onclick="closeModal()">
+            Отлично!
         </button>
 
-        <p id="error" class="error"></p>
-
-        <div id="results" class="results">
-            <h2>Результаты обработки</h2>
-
-            <div class="result-block">
-                <h3>Продукты</h3>
-                <div id="products"></div>
-            </div>
-
-            <div class="result-block">
-                <h3>Версии</h3>
-                <div id="versions"></div>
-            </div>
-        </div>
     </div>
+</div>
 
-    <script>
-        async function extractEntities() {
-            const text = document.getElementById("ticketText").value.trim();
-            const button = document.getElementById("extractButton");
-            const error = document.getElementById("error");
-            const results = document.getElementById("results");
+<script>
+    const form = document.getElementById("ticketForm");
+    const button = document.getElementById("submitButton");
+    const error = document.getElementById("error");
+    const modal = document.getElementById("successModal");
 
-            error.textContent = "";
-            results.style.display = "none";
+    form.addEventListener("submit", async function(event) {
+        event.preventDefault();
 
-            if (!text) {
-                error.textContent = "Введите текст обращения.";
-                return;
-            }
+        const text = document.getElementById("ticketText").value.trim();
 
-            button.disabled = true;
-            button.textContent = "Обработка...";
+        error.style.display = "none";
 
-            try {
-                const response = await fetch("/extract", {
-                    method: "POST",
-                    headers: {
-                        "Content-Type": "application/json"
-                    },
-                    body: JSON.stringify({ text: text })
-                });
-
-                if (!response.ok) {
-                    throw new Error("Не удалось обработать обращение.");
-                }
-
-                const data = await response.json();
-
-                showResults("products", data.products);
-                showResults("versions", data.versions);
-
-                results.style.display = "block";
-
-            } catch (err) {
-                error.textContent = "Ошибка: " + err.message;
-            } finally {
-                button.disabled = false;
-                button.textContent = "Извлечь сущности";
-            }
+        if (!text) {
+            showError("Пожалуйста, опишите вашу проблему.");
+            return;
         }
 
-        function showResults(elementId, items) {
-            const element = document.getElementById(elementId);
-            element.innerHTML = "";
+        button.disabled = true;
+        button.textContent = "Отправка обращения...";
 
-            if (items.length === 0) {
-                element.innerHTML = '<span class="empty">Ничего не найдено</span>';
-                return;
-            }
-
-            items.forEach(item => {
-                const tag = document.createElement("span");
-                tag.className = "tag";
-                tag.textContent = item;
-                element.appendChild(tag);
+        try {
+            const response = await fetch("/tickets", {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json"
+                },
+                body: JSON.stringify({ text: text })
             });
+
+            const data = await response.json();
+
+            if (!response.ok) {
+                throw new Error(data.detail || "Не удалось отправить обращение.");
+            }
+
+            document.getElementById("ticketNumber").textContent =
+                "Обращение №" + data.ticket_id;
+
+            modal.style.display = "flex";
+            form.reset();
+
+        } catch (err) {
+            showError(err.message);
+        } finally {
+            button.disabled = false;
+            button.textContent = "Отправить обращение →";
         }
-    </script>
+    });
+
+    function showError(message) {
+        error.textContent = message;
+        error.style.display = "block";
+    }
+
+    function closeModal() {
+        modal.style.display = "none";
+    }
+
+    modal.addEventListener("click", function(event) {
+        if (event.target === modal) {
+            closeModal();
+        }
+    });
+</script>
+
 </body>
 </html>

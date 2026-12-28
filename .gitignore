@@ -17,3 +17,10 @@ __pycache__/
 # Обученная модель RuBERT
 models/rubert_ner_model/
 models/*.zip
+
+# Локальная база данных
+support.db
+*.db
+
+# Обученные модели — не загружать обычным Git
+models/

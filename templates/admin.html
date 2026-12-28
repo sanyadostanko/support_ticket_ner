@@ -1,0 +1,630 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SupportDesk — Панель администратора</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f7fb;
+            color: #172033;
+        }
+
+        header {
+            height: 76px;
+            background: white;
+            border-bottom: 1px solid #e8edf5;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 6%;
+        }
+
+        .logo {
+            font-size: 23px;
+            font-weight: bold;
+            color: #2457d6;
+        }
+
+        .logo span {
+            color: #172033;
+        }
+
+        .admin-label {
+            color: #718096;
+            font-size: 14px;
+        }
+
+        main {
+            max-width: 1200px;
+            margin: 45px auto;
+            padding: 0 25px;
+        }
+
+        .page-heading {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 30px;
+            gap: 15px;
+        }
+
+        h1 {
+            font-size: 30px;
+            margin-bottom: 8px;
+        }
+
+        .subtitle {
+            color: #7b8798;
+            font-size: 14px;
+        }
+
+        .refresh-button {
+            border: none;
+            border-radius: 9px;
+            padding: 12px 18px;
+            background: #285bd7;
+            color: white;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        .logout-button {
+            border: 1px solid #dce3ee;
+            border-radius: 9px;
+            padding: 12px 18px;
+            background: white;
+            color: #dc3545;
+            cursor: pointer;
+            font-size: 14px;
+            transition: background 0.2s;
+        }
+
+        .logout-button:hover {
+            background: #fff1f2;
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+            margin-bottom: 28px;
+        }
+
+        .stat-card {
+            background: white;
+            border-radius: 13px;
+            padding: 23px;
+            box-shadow: 0 4px 18px rgba(25, 45, 90, 0.04);
+        }
+
+        .stat-title {
+            color: #8490a2;
+            font-size: 13px;
+            margin-bottom: 12px;
+        }
+
+        .stat-number {
+            font-size: 29px;
+            font-weight: bold;
+        }
+
+        .tickets-card {
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 4px 18px rgba(25, 45, 90, 0.04);
+        }
+
+        .tickets-card h2 {
+            font-size: 19px;
+            margin-bottom: 20px;
+        }
+
+        .table-wrapper {
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+        }
+
+        th {
+            color: #8490a2;
+            font-size: 12px;
+            font-weight: normal;
+            padding: 15px 12px;
+            border-bottom: 1px solid #edf0f5;
+        }
+
+        td {
+            padding: 17px 12px;
+            border-bottom: 1px solid #edf0f5;
+            font-size: 14px;
+        }
+
+        tbody tr {
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+
+        tbody tr:hover {
+            background: #f7f9ff;
+        }
+
+        .ticket-id {
+            color: #2457d6;
+            font-weight: bold;
+        }
+
+        .status {
+            display: inline-block;
+            padding: 6px 10px;
+            border-radius: 20px;
+            font-size: 12px;
+            background: #fff4dc;
+            color: #a56a00;
+        }
+
+        .status-progress {
+            background: #e8efff;
+            color: #2457d6;
+        }
+
+        .status-done {
+            background: #e5f8ed;
+            color: #16834a;
+        }
+
+        .empty {
+            text-align: center;
+            color: #8994a5;
+            padding: 35px;
+        }
+
+        .error {
+            color: #dc3545;
+            padding: 15px 0;
+        }
+
+        @media (max-width: 700px) {
+            .stats {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .page-heading {
+                align-items: flex-start;
+                flex-direction: column;
+            }
+
+            h1 {
+                font-size: 25px;
+            }
+
+            .tickets-card {
+                padding: 15px;
+            }
+        }
+
+        .search-panel {
+            display: flex;
+            gap: 12px;
+            margin-bottom: 22px;
+        }
+
+        .search-panel input {
+            flex: 1;
+            min-width: 0;
+            padding: 13px 15px;
+            border: 1px solid #dce3ee;
+            border-radius: 9px;
+            font-size: 14px;
+            outline: none;
+        }
+
+        .search-panel input:focus {
+            border-color: #3568e8;
+        }
+
+        .search-panel select {
+            min-width: 160px;
+            padding: 13px;
+            border: 1px solid #dce3ee;
+            border-radius: 9px;
+            background: white;
+            font-size: 14px;
+            cursor: pointer;
+        }
+
+        @media (max-width: 650px) {
+            .search-panel {
+                flex-direction: column;
+            }
+
+            .search-panel select {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Support<span>Desk</span></div>
+    <div class="admin-label">Панель администратора</div>
+</header>
+
+<main>
+
+    <section class="page-heading">
+        <div>
+            <h1>Обращения пользователей</h1>
+            <p class="subtitle">
+                Управление заявками службы технической поддержки
+            </p>
+        </div>
+
+        <div class="heading-actions">
+            <button class="refresh-button" onclick="loadTickets()">
+                ↻ Обновить
+            </button>
+
+            <button
+                onclick="window.location.href='/tickets/export'"
+                style="
+                    padding: 12px 18px;
+                    border: none;
+                    border-radius: 10px;
+                    background: #198754;
+                    color: white;
+                    cursor: pointer;
+                    font-size: 15px;
+                    margin-right: 8px;
+                "
+            >
+                ↓ Экспорт CSV
+            </button>
+
+            <button class="logout-button" onclick="logout()">
+                Выйти
+            </button>
+        </div>
+    </section>
+
+    <section class="stats">
+
+        <div class="stat-card">
+            <div class="stat-title">Всего обращений</div>
+            <div class="stat-number" id="totalCount">0</div>
+        </div>
+
+        <div class="stat-card">
+            <div class="stat-title">Новые обращения</div>
+            <div class="stat-number" id="newCount">0</div>
+        </div>
+
+        <div class="stat-card">
+            <div class="stat-title">Обращения в работе</div>
+            <div class="stat-number" id="progressCount">0</div>
+        </div>
+
+        <div class="stat-card">
+            <div class="stat-title">Решённые обращения</div>
+            <div class="stat-number" id="doneCount">0</div>
+        </div>
+
+        <div class="stat-card">
+            <div class="stat-title">Обращения за сегодня</div>
+            <div class="stat-number" id="todayCount">0</div>
+        </div>
+
+        <div class="stat-card">
+            <div class="stat-title">За последние 7 дней</div>
+            <div class="stat-number" id="weekCount">0</div>
+        </div>
+    </section>
+
+    <section class="tickets-card">
+
+        <h2>Список обращений</h2>
+
+        <div class="search-panel">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Поиск по номеру, продукту, версии или тексту..."
+            >
+
+            <select id="statusFilter">
+                <option value="Все">Все статусы</option>
+                <option value="Новое">Новое</option>
+                <option value="В работе">В работе</option>
+                <option value="Решено">Решено</option>
+            </select>
+
+            <select id="sortSelect">
+                <option value="newest">Сначала новые</option>
+                <option value="oldest">Сначала старые</option>
+                <option value="number-asc">По номеру ↑</option>
+                <option value="number-desc">По номеру ↓</option>
+                <option value="status">По статусу</option>
+            </select>
+
+        </div>
+
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>НОМЕР</th>
+                        <th>ПРОДУКТ</th>
+                        <th>ВЕРСИЯ</th>
+                        <th>ДАТА</th>
+                        <th>СТАТУС</th>
+                    </tr>
+                </thead>
+
+                <tbody id="ticketsTable">
+                    <tr>
+                        <td colspan="5" class="empty">
+                            Загрузка обращений...
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <p id="error" class="error"></p>
+
+    </section>
+
+</main>
+
+
+<script>
+    let allTickets = [];
+
+    // Загружаем обращения с сервера
+    async function loadTickets() {
+        const table = document.getElementById("ticketsTable");
+        const error = document.getElementById("error");
+
+        error.textContent = "";
+
+        table.innerHTML = `
+            <tr>
+                <td colspan="5" class="empty">Загрузка обращений...</td>
+            </tr>
+        `;
+
+        try {
+            const response = await fetch("/tickets");
+
+            if (!response.ok) {
+                throw new Error("Не удалось загрузить обращения.");
+            }
+
+            allTickets = await response.json();
+
+            // Обновляем статистику
+            document.getElementById("totalCount").textContent =
+                allTickets.length;
+
+            document.getElementById("newCount").textContent =
+                allTickets.filter(ticket => ticket.status === "Новое").length;
+
+            document.getElementById("doneCount").textContent =
+                allTickets.filter(ticket => ticket.status === "Решено").length;
+
+            // Количество обращений в работе
+            document.getElementById("progressCount").textContent =
+                allTickets.filter(ticket => ticket.status === "В работе").length;
+
+            // Количество обращений за сегодня
+            const now = new Date();
+
+            const startOfToday = new Date(
+                now.getFullYear(),
+                now.getMonth(),
+                now.getDate()
+            );
+
+            const todayCount = allTickets.filter(ticket => {
+                const createdAt = new Date(ticket.created_at.replace(" ", "T"));
+                return createdAt >= startOfToday && createdAt <= now;
+            }).length;
+
+            // Количество обращений за последние 7 дней
+            const sevenDaysAgo = new Date(
+                now.getTime() - 7 * 24 * 60 * 60 * 1000
+            );
+
+            const weekCount = allTickets.filter(ticket => {
+                const createdAt = new Date(ticket.created_at.replace(" ", "T"));
+                return createdAt >= sevenDaysAgo && createdAt <= now;
+            }).length;
+
+            document.getElementById("todayCount").textContent = todayCount;
+            document.getElementById("weekCount").textContent = weekCount;
+            // Отображаем обращения
+            filterTickets();
+
+        } catch (err) {
+            table.innerHTML = "";
+            error.textContent = err.message;
+        }
+    }
+
+
+    // Поиск и фильтрация обращений
+    function filterTickets() {
+        const searchText = document
+            .getElementById("searchInput")
+            .value
+            .trim()
+            .toLowerCase();
+
+        const selectedStatus =
+            document.getElementById("statusFilter").value;
+
+        const filteredTickets = allTickets.filter(ticket => {
+            const searchableText = [
+                ticket.id,
+                ticket.products,
+                ticket.versions,
+                ticket.text
+            ].join(" ").toLowerCase();
+
+            const matchesSearch = searchableText.includes(searchText);
+
+            const matchesStatus =
+                selectedStatus === "Все" ||
+                ticket.status === selectedStatus;
+
+            return matchesSearch && matchesStatus;
+        });
+
+        // Сортировка обращений
+        const sortType = document.getElementById("sortSelect").value;
+
+        filteredTickets.sort((a, b) => {
+            switch (sortType) {
+                case "newest":
+                    return new Date(b.created_at) - new Date(a.created_at);
+
+                case "oldest":
+                    return new Date(a.created_at) - new Date(b.created_at);
+
+                case "number-asc":
+                    return a.id - b.id;
+
+                case "number-desc":
+                    return b.id - a.id;
+
+                case "status":
+                    return a.status.localeCompare(b.status, "ru");
+
+                default:
+                    return 0;
+            }
+        });
+
+        renderTickets(filteredTickets);
+    }
+
+
+    // Отображение таблицы
+    function renderTickets(tickets) {
+        const table = document.getElementById("ticketsTable");
+
+        table.innerHTML = "";
+
+        if (tickets.length === 0) {
+            table.innerHTML = `
+                <tr>
+                    <td colspan="5" class="empty">
+                        Обращения не найдены
+                    </td>
+                </tr>
+            `;
+            return;
+        }
+
+        tickets.forEach(ticket => {
+            const row = document.createElement("tr");
+
+            let statusClass = "";
+
+            if (ticket.status === "В работе") {
+                statusClass = "status-progress";
+            } else if (ticket.status === "Решено") {
+                statusClass = "status-done";
+            }
+
+            row.innerHTML = `
+                <td class="ticket-id">#${ticket.id}</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>
+                    <span class="status ${statusClass}"></span>
+                </td>
+            `;
+
+            // Безопасно добавляем данные из обращений
+            row.children[1].textContent =
+                ticket.products || "Не определён";
+
+            row.children[2].textContent =
+                ticket.versions || "Не определена";
+
+            row.children[3].textContent =
+                ticket.created_at;
+
+            row.querySelector(".status").textContent =
+                ticket.status;
+
+            row.addEventListener("click", () => {
+                window.location.href = `/admin/ticket/${ticket.id}`;
+            });
+
+            table.appendChild(row);
+        });
+    }
+
+
+    // Подключаем обработчики поиска и фильтра
+    document
+        .getElementById("searchInput")
+        .addEventListener("input", filterTickets);
+
+    document
+        .getElementById("statusFilter")
+        .addEventListener("change", filterTickets);
+
+    document
+        .getElementById("sortSelect")
+        .addEventListener("change", filterTickets);
+
+    // Выход администратора
+    async function logout() {
+        try {
+            const response = await fetch("/logout", {
+                method: "POST"
+            });
+
+            if (!response.ok) {
+                throw new Error("Не удалось выполнить выход.");
+            }
+
+            window.location.href = "/login";
+
+        } catch (error) {
+            alert(error.message);
+        }
+    }
+    // Загружаем обращения при открытии страницы
+    loadTickets();
+    // Автоматически обновляем список каждые 10 секунд
+    setInterval(() => {
+        loadTickets();
+    }, 10000);
+
+</script>
+
+
+</body>
+</html>

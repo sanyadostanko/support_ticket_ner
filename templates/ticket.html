@@ -1,0 +1,453 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SupportDesk — Обращение</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f7fb;
+            color: #172033;
+        }
+
+        header {
+            height: 76px;
+            background: white;
+            border-bottom: 1px solid #e8edf5;
+            display: flex;
+            align-items: center;
+            padding: 0 7%;
+        }
+
+        .logo {
+            font-size: 23px;
+            font-weight: bold;
+            color: #2457d6;
+        }
+
+        .logo span {
+            color: #172033;
+        }
+
+        main {
+            max-width: 850px;
+            margin: 45px auto;
+            padding: 0 20px;
+        }
+
+        .back {
+            display: inline-block;
+            color: #285bd7;
+            text-decoration: none;
+            margin-bottom: 25px;
+            font-size: 14px;
+        }
+
+        .heading {
+            margin-bottom: 25px;
+        }
+
+        h1 {
+            font-size: 29px;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            color: #8490a2;
+            font-size: 14px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 4px 18px rgba(25, 45, 90, 0.04);
+            margin-bottom: 20px;
+        }
+
+        .card h2 {
+            font-size: 18px;
+            margin-bottom: 22px;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 22px;
+        }
+
+        .info-label {
+            font-size: 13px;
+            color: #8490a2;
+            margin-bottom: 8px;
+        }
+
+        .info-value {
+            font-size: 15px;
+            font-weight: bold;
+        }
+
+        .status {
+            display: inline-block;
+            padding: 7px 12px;
+            border-radius: 20px;
+            background: #fff4dc;
+            color: #a56a00;
+            font-size: 13px;
+        }
+
+        .status-progress {
+            background: #e8efff;
+            color: #2457d6;
+        }
+
+        .status-done {
+            background: #e5f8ed;
+            color: #16834a;
+        }
+
+        .ticket-text {
+            background: #f7f9fc;
+            border-radius: 10px;
+            padding: 20px;
+            line-height: 1.7;
+            font-size: 15px;
+            white-space: pre-wrap;
+            overflow-wrap: anywhere;
+        }
+
+        .error {
+            color: #dc3545;
+        }
+
+        .loading {
+            color: #8490a2;
+        }
+
+        @media (max-width: 550px) {
+            .info-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .card {
+                padding: 22px;
+            }
+        }
+        select {
+            display: block;
+            width: 100%;
+            max-width: 220px;
+            padding: 11px;
+            margin-top: 10px;
+            border: 1px solid #dce3ee;
+            border-radius: 8px;
+            background: white;
+            font-size: 14px;
+        }
+
+        #saveStatusButton {
+            display: block;
+            margin-top: 12px;
+            padding: 11px 16px;
+            border: none;
+            border-radius: 8px;
+            background: #285bd7;
+            color: white;
+            cursor: pointer;
+        }
+
+        #statusMessage {
+            margin-top: 10px;
+            font-size: 13px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Support<span>Desk</span></div>
+</header>
+
+<main>
+
+    <a href="/admin" class="back">← Вернуться к обращениям</a>
+
+    <section class="heading">
+        <h1 id="title">Обращение</h1>
+        <p class="subtitle">Подробная информация о заявке пользователя</p>
+    </section>
+
+    <div id="content" class="loading">
+        Загрузка обращения...
+    </div>
+
+</main>
+
+
+<script>
+    // Загрузка информации об обращении
+    async function loadTicket() {
+        const ticketId = window.location.pathname.split("/").pop();
+        const content = document.getElementById("content");
+
+        try {
+            const response = await fetch(`/tickets/${ticketId}`);
+
+            if (!response.ok) {
+                throw new Error("Обращение не найдено.");
+            }
+
+            const ticket = await response.json();
+
+            document.getElementById("title").textContent =
+                `Обращение №${ticket.id}`;
+
+            content.className = "";
+
+            content.innerHTML = `
+                <section class="card">
+                    <h2>Информация об обращении</h2>
+
+                    <div class="info-grid">
+
+                        <div>
+                            <div class="info-label">Номер обращения</div>
+                            <div class="info-value">#${ticket.id}</div>
+                        </div>
+
+                        <div>
+                            <div class="info-label">Дата регистрации</div>
+                            <div class="info-value">${ticket.created_at}</div>
+                        </div>
+
+                        <div>
+                            <div class="info-label">Продукт</div>
+                            <div class="info-value"></div>
+                        </div>
+
+                        <div>
+                            <div class="info-label">Версия</div>
+                            <div class="info-value"></div>
+                        </div>
+
+                        <div>
+                            <div class="info-label">Статус обращения</div>
+
+                            <select id="statusSelect">
+                                <option value="Новое">Новое</option>
+                                <option value="В работе">В работе</option>
+                                <option value="Решено">Решено</option>
+                            </select>
+
+                            <button
+                                id="saveStatusButton"
+                                onclick="updateStatus()"
+                            >
+                                Сохранить статус
+                            </button>
+
+                            <button
+                                id="deleteTicketButton"
+                                onclick="deleteTicket()"
+                                style="
+                                    background: #dc3545;
+                                    color: white;
+                                    border: none;
+                                    padding: 12px 18px;
+                                    border-radius: 9px;
+                                    cursor: pointer;
+                                    margin-top: 12px;
+                                "
+                            >
+                                Удалить обращение
+                            </button>
+
+                            <p id="statusMessage"></p>
+                        </div>
+
+                    </div>
+                </section>
+
+                <section class="card">
+                    <h2>Полный текст обращения</h2>
+                    <div class="ticket-text"></div>
+                </section>
+
+                <section class="card">
+                    <h2>История изменений</h2>
+                    <div id="ticketHistory" class="loading">
+                        Загрузка истории...
+                    </div>
+                </section>
+            `;
+
+            // Заполняем информацию об обращении
+            const values = content.querySelectorAll(".info-value");
+
+            values[2].textContent = ticket.products || "Не определён";
+            values[3].textContent = ticket.versions || "Не определена";
+
+            // Устанавливаем текущий статус
+            document.getElementById("statusSelect").value = ticket.status;
+
+            // Показываем полный текст обращения
+            content.querySelector(".ticket-text").textContent =
+                ticket.text;
+
+            // Загружаем историю изменения статусов
+            await loadTicketHistory(ticketId);
+
+        } catch (error) {
+            content.className = "error";
+            content.textContent = error.message;
+        }
+    }
+
+    // Загрузка истории изменения статусов
+    async function loadTicketHistory(ticketId) {
+        const historyContainer = document.getElementById("ticketHistory");
+
+        try {
+            const response = await fetch(`/tickets/${ticketId}/history`);
+
+            if (!response.ok) {
+                throw new Error("Не удалось загрузить историю изменений.");
+            }
+
+            const history = await response.json();
+
+            historyContainer.innerHTML = "";
+
+            if (history.length === 0) {
+                historyContainer.textContent = "История изменений пока пуста.";
+                return;
+            }
+
+            history.forEach(item => {
+                const entry = document.createElement("div");
+
+                entry.style.padding = "12px 0";
+                entry.style.borderBottom = "1px solid #e8edf5";
+
+                const status = document.createElement("div");
+                status.style.fontWeight = "bold";
+                status.textContent = item.status;
+
+                const date = document.createElement("div");
+                date.style.fontSize = "13px";
+                date.style.color = "#8490a2";
+                date.style.marginTop = "5px";
+                date.textContent = item.changed_at;
+
+                entry.appendChild(status);
+                entry.appendChild(date);
+
+                historyContainer.appendChild(entry);
+            });
+
+        } catch (error) {
+            historyContainer.className = "error";
+            historyContainer.textContent = error.message;
+        }
+    }
+
+    // Изменение статуса обращения
+    async function updateStatus() {
+        const ticketId = window.location.pathname.split("/").pop();
+
+        const status = document.getElementById("statusSelect").value;
+        const button = document.getElementById("saveStatusButton");
+        const message = document.getElementById("statusMessage");
+
+        button.disabled = true;
+        button.textContent = "Сохранение...";
+        message.textContent = "";
+
+        try {
+            const response = await fetch(`/tickets/${ticketId}/status`, {
+                method: "PATCH",
+                headers: {
+                    "Content-Type": "application/json"
+                },
+                body: JSON.stringify({
+                    status: status
+                })
+            });
+
+            const data = await response.json();
+
+            if (!response.ok) {
+                throw new Error(
+                    data.detail || "Не удалось изменить статус."
+                );
+            }
+
+            message.style.color = "#16834a";
+            message.textContent = "Статус успешно изменён!";
+
+        } catch (error) {
+            message.style.color = "#dc3545";
+            message.textContent = error.message;
+
+        } finally {
+            button.disabled = false;
+            button.textContent = "Сохранить статус";
+        }
+    }
+
+    // Удаление обращения
+    async function deleteTicket() {
+        const ticketId = window.location.pathname.split("/").pop();
+
+        const confirmed = confirm(
+            `Вы действительно хотите удалить обращение №${ticketId}? Это действие нельзя отменить.`
+        );
+
+        if (!confirmed) {
+            return;
+        }
+
+        const button = document.getElementById("deleteTicketButton");
+        button.disabled = true;
+        button.textContent = "Удаление...";
+
+        try {
+            const response = await fetch(`/tickets/${ticketId}`, {
+                method: "DELETE"
+            });
+
+            const data = await response.json();
+
+            if (!response.ok) {
+                throw new Error(data.detail || "Не удалось удалить обращение.");
+            }
+
+            alert("Обращение успешно удалено!");
+
+            window.location.href = "/admin";
+
+        } catch (error) {
+            alert(error.message);
+            button.disabled = false;
+            button.textContent = "Удалить обращение";
+        }
+    }
+
+
+    // Загружаем обращение при открытии страницы
+    loadTicket();
+</script>
+
+
+</body>
+</html>

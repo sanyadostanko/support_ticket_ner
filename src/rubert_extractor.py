@@ -5,7 +5,7 @@ from transformers import AutoTokenizer, AutoModelForTokenClassification
 
 
 class RuBERTExtractor:
-    def __init__(self, model_path="models/rubert_ner_model"):
+    def __init__(self, model_path="models/rubert_ner_model_v3"):
         self.tokenizer = AutoTokenizer.from_pretrained(model_path)
         self.model = AutoModelForTokenClassification.from_pretrained(model_path)
         self.model.eval()
